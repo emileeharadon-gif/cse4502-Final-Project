@@ -72,8 +72,7 @@ model = Pipeline([
             min_df=2,
             max_df=0.95,
             sublinear_tf=True,
-            strip_accents="unicode",
-            dtype="float32"
+            strip_accents="unicode"
         )
     ),
     (
