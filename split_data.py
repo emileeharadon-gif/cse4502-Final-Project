@@ -1,62 +1,130 @@
 
 import pandas as pd
 from pathlib import Path
-from sklearn.model_selection import train_test_split
+from sklearn.model_selection import GroupShuffleSplit
 
-# Paths
+# ==========================================
+# PATHS
+# ==========================================
+
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
 
 PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-# Load original datasets
+# ==========================================
+# LOAD DATA
+# ==========================================
+
 train_df = pd.read_csv(DATA_DIR / "train_data.csv")
 test_df = pd.read_csv(DATA_DIR / "test_data.csv")
 
-# Inspect duplicate labels before splitting
-duplicate_labels = (
+print("=" * 50)
+print("INITIAL DATASET")
+print("=" * 50)
+
+print("Training shape:", train_df.shape)
+print("Test shape:", test_df.shape)
+
+# ==========================================
+# REMOVE BLANK SENTENCES
+# ==========================================
+
+train_df["sentence"] = train_df["sentence"].fillna("").astype(str)
+
+before = len(train_df)
+
+train_df = train_df[
+    train_df["sentence"].str.strip() != ""
+].copy()
+
+print("\nBlank sentences removed:", before - len(train_df))
+
+# ==========================================
+# REMOVE CONFLICTING SENTIMENT LABELS
+# ==========================================
+
+label_counts = (
     train_df.groupby("sentence")["sentiment"]
     .nunique()
 )
 
-conflicting = duplicate_labels[duplicate_labels > 1]
+conflicting_sentences = label_counts[
+    label_counts > 1
+].index
 
-print("Sentences with conflicting labels:", len(conflicting))
+print("Conflicting unique sentences:", len(conflicting_sentences))
 
-# Remove exact duplicate rows only
+before = len(train_df)
+
+train_df = train_df[
+    ~train_df["sentence"].isin(conflicting_sentences)
+].copy()
+
+print("Conflicting records removed:", before - len(train_df))
+
+# ==========================================
+# REMOVE EXACT DUPLICATES
+# ==========================================
+
+before = len(train_df)
+
 train_df = train_df.drop_duplicates(
     subset=["sentence", "sentiment"]
 ).reset_index(drop=True)
 
-# Stratified 90/10 training-validation split
-train_split, val_split = train_test_split(
-    train_df,
+print("Duplicate records removed:", before - len(train_df))
+
+# ==========================================
+# STRATIFIED TRAIN / VALIDATION SPLIT
+# GROUPED BY SENTENCE
+# ==========================================
+
+splitter = GroupShuffleSplit(
+    n_splits=1,
     test_size=0.10,
-    random_state=42,
-    stratify=train_df["sentiment"]
+    random_state=42
 )
 
-# Reset indices
-train_split = train_split.reset_index(drop=True)
-val_split = val_split.reset_index(drop=True)
+train_indices, val_indices = next(
+    splitter.split(
+        train_df,
+        train_df["sentiment"],
+        groups=train_df["sentence"]
+    )
+)
 
-# Save all three datasets
+train_split = train_df.iloc[train_indices].reset_index(drop=True)
+val_split = train_df.iloc[val_indices].reset_index(drop=True)
+
+# ==========================================
+# SAVE DATASETS
+# ==========================================
+
 train_split.to_csv(
-    PROCESSED_DIR / "train.csv", index=False
+    PROCESSED_DIR / "train.csv",
+    index=False
 )
 
 val_split.to_csv(
-    PROCESSED_DIR / "validation.csv", index=False
+    PROCESSED_DIR / "validation.csv",
+    index=False
 )
 
-# Preserve original test data
+# Preserve original Kaggle test data
 test_df.to_csv(
-    PROCESSED_DIR / "test.csv", index=False
+    PROCESSED_DIR / "test.csv",
+    index=False
 )
 
-# Report
-print("\nDataset split complete!")
+# ==========================================
+# REPORT
+# ==========================================
+
+print("\n" + "=" * 50)
+print("FINAL DATASET SUMMARY")
+print("=" * 50)
 
 print("Training:", train_split.shape)
 print("Validation:", val_split.shape)
@@ -70,3 +138,13 @@ print(val_split["sentiment"].value_counts(normalize=True))
 
 print("\nTest distribution:")
 print(test_df["sentiment"].value_counts(normalize=True))
+
+# ==========================================
+# VERIFY NO SENTENCE OVERLAP
+# ==========================================
+
+overlap = set(train_split["sentence"]) & set(val_split["sentence"])
+
+print("\nTrain-validation sentence overlap:", len(overlap))
+
+print("\nProcessed datasets saved successfully!")
