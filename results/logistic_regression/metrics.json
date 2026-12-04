@@ -1,0 +1,24 @@
+{
+    "model": "Logistic Regression",
+    "accuracy": 0.8163296275525352,
+    "precision": 0.8085048118300603,
+    "recall": 0.8249860286877612,
+    "f1_score": 0.8166622760800843,
+    "macro_f1": 0.8163290228969395,
+    "training_time_seconds": 123.05726120015606,
+    "prediction_time_seconds": 10.79010899993591,
+    "prediction_time_per_sample_ms": 0.07119129746271177,
+    "training_samples": 1364080,
+    "validation_samples": 151565,
+    "vocabulary_size": 50000,
+    "confusion_matrix": [
+        [
+            61726,
+            14685
+        ],
+        [
+            13153,
+            62001
+        ]
+    ]
+}
