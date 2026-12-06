@@ -32,7 +32,7 @@ python split_data.py
 # 2. Logistic regression (local, CPU, ~2 min)
 python models/baseline.py
 
-# 3. BiLSTM (GPU recommended, ~45 min on 1.36M rows)
+# 3. BiLSTM (GPU recommended, ~19 min on a T4, 1.27M rows)
 python models/lstm.py
 ```
 
