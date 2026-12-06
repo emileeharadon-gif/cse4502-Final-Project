@@ -1,0 +1,87 @@
+{
+    "test_set": {
+        "original_rows": 156495,
+        "dropped_rows": 0,
+        "dropped_label_counts": {},
+        "rows_used": 156495
+    },
+    "sklearn_version": "1.6.1",
+    "skipped_models": [],
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 0.8198664494073293,
+            "precision": 0.8126871327229132,
+            "recall": 0.8330128490837546,
+            "f1_score": 0.8227244714434844,
+            "macro_f1": 0.8198196175833794,
+            "confusion_matrix": [
+                [
+                    62891,
+                    15077
+                ],
+                [
+                    13113,
+                    65414
+                ]
+            ],
+            "prediction_time_seconds": 4.582343188999857,
+            "prediction_time_per_sample_ms": 0.029281083670403895,
+            "prediction_device": "cpu",
+            "test_samples": 156495,
+            "training_samples": 1267609,
+            "training_time_seconds": 80.75002680008765,
+            "peak_ram_cpu_gb": 1.84814453125,
+            "peak_gpu_memory_gb": null
+        },
+        "Bidirectional LSTM": {
+            "accuracy": 0.8335410076999266,
+            "precision": 0.8483187085982822,
+            "recall": 0.8137710596355394,
+            "f1_score": 0.8306858361064892,
+            "macro_f1": 0.8334936589382849,
+            "confusion_matrix": [
+                [
+                    66542,
+                    11426
+                ],
+                [
+                    14624,
+                    63903
+                ]
+            ],
+            "prediction_time_seconds": 6.881778388999919,
+            "prediction_time_per_sample_ms": 0.04397442978369864,
+            "prediction_device": "Tesla T4",
+            "test_samples": 156495,
+            "training_samples": 1267609,
+            "training_time_seconds": 1132.8887330310001,
+            "peak_ram_cpu_gb": null,
+            "peak_gpu_memory_gb": 0.17709970474243164
+        },
+        "DistilBERT": {
+            "accuracy": 0.8424358605706253,
+            "precision": 0.8514188792484833,
+            "recall": 0.8310135367453233,
+            "f1_score": 0.8410924651354625,
+            "macro_f1": 0.8424245987870471,
+            "confusion_matrix": [
+                [
+                    66580,
+                    11388
+                ],
+                [
+                    13270,
+                    65257
+                ]
+            ],
+            "prediction_time_seconds": 51.481096710999736,
+            "prediction_time_per_sample_ms": 0.32896320464551415,
+            "prediction_device": "Tesla T4",
+            "test_samples": 156495,
+            "training_samples": 200000,
+            "training_time_seconds": 823.1796752749999,
+            "peak_ram_cpu_gb": null,
+            "peak_gpu_memory_gb": 1.2833294868469238
+        }
+    }
+}

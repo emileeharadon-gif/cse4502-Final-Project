@@ -1,30 +1,30 @@
 {
     "model": "Bidirectional LSTM",
-    "accuracy": 0.8283838617094976,
-    "precision": 0.840396204197548,
-    "recall": 0.8071958911036006,
-    "f1_score": 0.8234615410719497,
-    "macro_f1": 0.8282503384185869,
-    "training_time_seconds": 2588.020942099858,
-    "prediction_time_seconds": 11.904745999956504,
-    "prediction_time_per_sample_ms": 0.07854548213609015,
+    "accuracy": 0.8292603268818426,
+    "precision": 0.844244663017194,
+    "recall": 0.807698312445889,
+    "f1_score": 0.8255672256716764,
+    "macro_f1": 0.8291837574530199,
+    "training_time_seconds": 1132.8887330310001,
+    "prediction_time_seconds": 8.579273008999962,
+    "prediction_time_per_sample_ms": 0.06091243634181988,
     "vocabulary_size": 50000,
-    "training_samples": 1364080,
-    "validation_samples": 151565,
+    "training_samples": 1267609,
+    "validation_samples": 140846,
     "embedding_dim": 100,
     "hidden_dim": 64,
     "batch_size": 32,
     "epochs_completed": 3,
     "best_epoch": 3,
-    "peak_gpu_memory_gb": 0.17701053619384766,
+    "peak_gpu_memory_gb": 0.17709970474243164,
     "confusion_matrix": [
         [
-            64890,
-            11521
+            59890,
+            10499
         ],
         [
-            14490,
-            60664
+            13549,
+            56908
         ]
     ]
 }

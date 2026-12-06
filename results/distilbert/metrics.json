@@ -1,0 +1,36 @@
+{
+    "model": "DistilBERT",
+    "pretrained_model": "distilbert-base-uncased",
+    "accuracy": 0.8401303551396561,
+    "precision": 0.8489692522711391,
+    "recall": 0.8276537462565821,
+    "f1_score": 0.8381760034496388,
+    "macro_f1": 0.8401070340439843,
+    "training_time_seconds": 823.1796752749999,
+    "prediction_time_seconds": 52.511711851999735,
+    "prediction_time_per_sample_ms": 0.37283069346662123,
+    "sample_size_setting": 200000,
+    "used_full_training_set": false,
+    "training_samples": 200000,
+    "full_training_rows": 1267609,
+    "validation_samples": 140846,
+    "max_length": 64,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "fp16": true,
+    "seed": 42,
+    "device": "Tesla T4",
+    "epochs_completed": 2,
+    "best_epoch": 2,
+    "peak_gpu_memory_gb": 1.2833294868469238,
+    "confusion_matrix": [
+        [
+            60015,
+            10374
+        ],
+        [
+            12143,
+            58314
+        ]
+    ]
+}

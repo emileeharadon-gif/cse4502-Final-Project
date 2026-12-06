@@ -1,7 +1,9 @@
 
+import sys
 import json
 import time
 import joblib
+import sklearn
 import pandas as pd
 
 from pathlib import Path
@@ -30,6 +32,31 @@ DATA_DIR = BASE_DIR / "data" / "processed"
 RESULTS_DIR = BASE_DIR / "results" / "logistic_regression"
 
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+
+# ==========================================
+# MEMORY TRACKING
+# Peak resident memory of the whole process (OS-reported).
+# Used instead of tracemalloc because tracemalloc slows down
+# Python-heavy code like TF-IDF tokenization (which would inflate
+# training time) and does not see liblinear's C allocations.
+# ==========================================
+
+def peak_process_memory_gb():
+
+    if sys.platform == "win32":
+        import psutil
+        return psutil.Process().memory_info().peak_wset / 1024**3
+
+    import resource
+
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+
+    # Linux reports kilobytes, macOS reports bytes
+    if sys.platform == "darwin":
+        return peak / 1024**3
+
+    return peak / 1024**2
 
 
 # ==========================================
@@ -101,9 +128,12 @@ model.fit(X_train, y_train)
 
 training_time = time.perf_counter() - start_time
 
+peak_memory = peak_process_memory_gb()
+
 print("\nTraining complete!")
 print(f"Training time: {training_time:.2f} seconds")
 print(f"Training time: {training_time / 60:.2f} minutes")
+print(f"Peak RAM (CPU): {peak_memory:.3f} GB")
 
 vocab_size = len(
     model.named_steps["tfidf"].vocabulary_
@@ -254,6 +284,8 @@ metrics = {
     "training_samples": int(len(X_train)),
     "validation_samples": int(len(X_val)),
     "vocabulary_size": int(vocab_size),
+    "peak_ram_cpu_gb": float(peak_memory),
+    "sklearn_version": sklearn.__version__,
     "confusion_matrix": cm.tolist()
 }
 
