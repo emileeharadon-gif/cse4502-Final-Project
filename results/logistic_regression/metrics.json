@@ -1,26 +1,24 @@
 {
     "model": "Logistic Regression",
-    "accuracy": 0.8188446956250088,
-    "precision": 0.812609554547731,
-    "recall": 0.8290446655406843,
-    "f1_score": 0.8207448415402665,
-    "macro_f1": 0.8188243378440391,
-    "training_time_seconds": 80.75002680008765,
-    "prediction_time_seconds": 7.680548600037582,
-    "prediction_time_per_sample_ms": 0.05453153515213483,
-    "training_samples": 1267609,
-    "validation_samples": 140846,
+    "accuracy": 0.8163296275525352,
+    "precision": 0.8085048118300603,
+    "recall": 0.8249860286877612,
+    "f1_score": 0.8166622760800843,
+    "macro_f1": 0.8163290228969395,
+    "training_time_seconds": 123.05726120015606,
+    "prediction_time_seconds": 10.79010899993591,
+    "prediction_time_per_sample_ms": 0.07119129746271177,
+    "training_samples": 1364080,
+    "validation_samples": 151565,
     "vocabulary_size": 50000,
-    "peak_ram_cpu_gb": 1.84814453125,
-    "sklearn_version": "1.9.1",
     "confusion_matrix": [
         [
-            56919,
-            13470
+            61726,
+            14685
         ],
         [
-            12045,
-            58412
+            13153,
+            62001
         ]
     ]
 }
