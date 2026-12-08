@@ -1,0 +1,201 @@
+sample,row,sentence,actual_sentiment,labeled_as,prob_logistic_regression,prob_lstm,prob_distilbert,judgment,verdict
+flagged,123742,mornin everyone just seen bobby off tired late night and just feel so hungry yet sick,1,positive,0.0420076061727127,0.0050800275057554,0.0144756902009248,negative,label_contradicted
+flagged,137178,alexalltimelow i hate you for not coming to perth,1,positive,0.0904142792800593,0.0153191164135932,0.0189054477959871,negative,label_contradicted
+flagged,36003,everybody s laughing at my neon day glow argyle socks,0,negative,0.92521256070713,0.9949819445610046,0.9155072569847108,unclear,unclear
+flagged,29242,off to bed got an awesome cow girl hat at dance it makes me laugh getting city of bones tomorrow up at,0,negative,0.9059193257937034,0.9659700989723206,0.9868026375770568,positive,label_contradicted
+flagged,61831,i ended up true to form doing nothing i do feel bad leaving dad the washing up but he didn t do any last week so balls to guilt,1,positive,0.0253221172136056,0.0553666539490222,0.0730323866009712,unclear,unclear
+flagged,84721,tomvb nice of you to say hello in steam chat you bastard,0,negative,0.951627331555134,0.9524644613265992,0.9368072748184204,unclear,unclear
+flagged,105977,irvingreid xn n h net failed in tweetdeck based on amazon air too unicode still isn t here,1,positive,0.0316888573388894,0.0094602992758154,0.0097838751971721,negative,label_contradicted
+flagged,115202,i love you will,0,negative,0.9366504793423138,0.9472641944885254,0.9128255248069764,positive,label_contradicted
+flagged,15614,lannagirl and i missed the midnight train to georgia,1,positive,0.0551411945452364,0.0242884270846843,0.0137158744037151,unclear,unclear
+flagged,93017,is about to do his hour workout at the gym gotta love it whoo hoo,0,negative,0.9648746857269992,0.9860178232192992,0.9904590845108032,positive,label_contradicted
+flagged,135382,totsz srry im not going on my laptop sickko here and tryna read my history book ugh totally ewwith,1,positive,0.0410133442615606,0.0784501805901527,0.0171602293848991,negative,label_contradicted
+flagged,79104,jooeyjunior nope but i have chinese friends studying in australia no link though,1,positive,0.0553531807174754,0.0830218717455864,0.0482263453304767,unclear,unclear
+flagged,43752,random rap videos in the background bet is in great need of a lift something fresh like real talk its becoming theworse,0,negative,0.9266487200909572,0.9603927135467528,0.9542226791381836,negative,label_supported
+flagged,75115,ahhh angels give me something to smile about,0,negative,0.9251287851760152,0.9396847486495972,0.959799826145172,unclear,unclear
+flagged,87411,broodman now i don t feel like i ll be missing out entirely,1,positive,0.0269094360207731,0.0415663048624992,0.0283283125609159,positive,label_supported
+flagged,118427,karilyn s phone works but i m online erick s computer is slow,1,positive,0.0687861814586017,0.0627188831567764,0.0577053166925907,unclear,unclear
+flagged,91456,official_leon i had tickets to see you on tour was gutted when they canceled it even though i have seen you times before x,1,positive,0.0352952331827314,0.0559401884675025,0.0092680128291249,negative,label_contradicted
+flagged,94881,is sad its my moms birthday and shes home sick feel bettter mommy i love u,1,positive,0.0252718842952748,0.0160435792058706,0.0131719503551721,negative,label_contradicted
+flagged,84318,dear chad i dont want to move anymore please finish,1,positive,0.0597554863020201,0.0674497634172439,0.0243070181459188,negative,label_contradicted
+flagged,116900,sha_ron gettin prepared to go back to work morow i ve been off for the last months so sad back on my grind lol,1,positive,0.0081019078943031,0.0165366977453231,0.022457055747509,negative,label_contradicted
+flagged,65568,badgerbiscuit errrrrrrrr thanks and actually its now ha,0,negative,0.9647292920097388,0.936400830745697,0.9086179733276368,unclear,unclear
+flagged,65520,aaaaaand it s raining,1,positive,0.057950889664579,0.0683096125721931,0.0643000528216362,negative,label_contradicted
+flagged,112307,ii know but i can t seem to find george hill,1,positive,0.0501185377915117,0.0071948133409023,0.0078007578849792,negative,label_contradicted
+flagged,122234,karinalopez thanx,0,negative,0.971465160874667,0.9695866703987122,0.992495894432068,positive,label_contradicted
+flagged,88094,vivanicole well i want it in my bed right now but we cant get everything we want now can we,1,positive,0.065704806726823,0.0984665304422378,0.0595921911299228,unclear,unclear
+flagged,45763,kupcakes welcome to my life,0,negative,0.9247346367071778,0.9447078704833984,0.9906960725784302,unclear,unclear
+flagged,27258,omg so sad marley dies not quite the ending i had been hoping for hills finale rerun,1,positive,0.0081297485911431,0.0049955672584474,0.0063143647275865,negative,label_contradicted
+flagged,48990,becki i miss you,1,positive,0.0116308284298683,0.0742087438702583,0.0278484504669904,negative,label_contradicted
+flagged,103468,camping ought to do your back a lot of good,0,negative,0.9150913353850796,0.9857507944107056,0.980967342853546,unclear,unclear
+flagged,106876,nadiaannj it is very sad,1,positive,0.0025257712601625,0.0063549503684043,0.003010198706761,negative,label_contradicted
+flagged,103631,the train is gloriously empty a pod of four seats all to myself wish i had more crap to spread out,1,positive,0.0155595371170897,0.0173668414354324,0.0847954079508781,positive,label_supported
+flagged,20075,need to pee need to pee need to pee also don t want to work today don t want to work today don t want to work today,1,positive,0.0327761429987456,0.0424744673073291,0.0257360599935054,negative,label_contradicted
+flagged,41018,is going to work wishing it was still last night,1,positive,0.0703303012961416,0.0457735359668731,0.0142819341272115,negative,label_contradicted
+flagged,61968,jaredeast aw that sucks what happened to it mine looks all pretty and new,1,positive,0.0454886150505109,0.0266725216060876,0.065964937210083,unclear,unclear
+flagged,24070,being a hungover pile of poop,1,positive,0.0884592736342955,0.0310338661074638,0.0085278004407882,negative,label_contradicted
+flagged,29328,emazingerin it s cool,0,negative,0.9681711005372536,0.9889956712722778,0.9954615235328674,positive,label_contradicted
+flagged,131398,i want donut stix they only got them in the hood i swear i hate valley stream im moving back home to south sideeee,1,positive,0.059184376922978,0.082662709057331,0.0277692452073097,negative,label_contradicted
+flagged,98565,motchick get thee home quick smart,0,negative,0.930314141260767,0.9649962186813354,0.9193534255027772,unclear,unclear
+flagged,56285,oh bummers slept too much and missed the market what the hack then i have more time to knit,1,positive,0.0685849072177206,0.062419980764389,0.0597017407417297,unclear,unclear
+flagged,59420,awesome paul s playing video games with my brother and i m on twitter,0,negative,0.9413424355610468,0.9489381909370422,0.9842759370803832,unclear,unclear
+flagged,12256,wooohooo go twilight man i feel sick really oh i can feel im giving up trying to hear from him,1,positive,0.0462692367342433,0.0611607432365417,0.0613115355372428,negative,label_contradicted
+flagged,97929,allearsdeb i want to stay at the treehouse villas soooo bad,1,positive,0.0472238692509204,0.0555596947669982,0.0387198328971862,unclear,unclear
+flagged,43232,aw i always cry at the end of uptown girls,1,positive,0.0960102443910417,0.0443534329533577,0.0110081871971488,negative,label_contradicted
+flagged,45660,hey every,0,negative,0.9341500383560378,0.916494071483612,0.9846346974372864,unclear,unclear
+flagged,71292,pauljchambers http twitpic com zxp int lookin good,0,negative,0.906245216910714,0.9824258089065552,0.9958011507987976,positive,label_contradicted
+flagged,87875,oh dear reneemyrenee letters or less nospacebar saturday isn t til saturday,1,positive,0.0951717608417245,0.0205716434866189,0.0174424834549427,unclear,unclear
+flagged,100519,up is such a cute movie really sad in some parts but pixar ceases to fail at putting out bad movies,1,positive,0.0749531837694931,0.0767649710178375,0.076132483780384,positive,label_supported
+flagged,140757,oh and no more im bored i cant be there is so much to do if im bored then im doing something wrong like spacing out so shame on me,1,positive,0.0158327119378419,0.0342894233763217,0.0121003855019807,unclear,unclear
+flagged,87802,jamieneish thankyou,0,negative,0.9846501922070292,0.98503440618515,0.9947186708450316,positive,label_contradicted
+flagged,106574,jennywittman yes we will watch pick a night for talking mooseheads and will do it busy tonight,0,negative,0.9848457081906676,0.9640069007873536,0.9696707129478456,unclear,unclear
+flagged,93377,jenny_araujo hmm thanks a lot,0,negative,0.912118456104507,0.9555384516716005,0.9494823217391968,unclear,unclear
+flagged,76907,i wanna go home miss my daddy and my mami lol,1,positive,0.0227092650476054,0.0759588107466697,0.0205277875065803,negative,label_contradicted
+flagged,25800,kristofferdiaz it actually tastes really good,0,negative,0.9388156990595314,0.9812033772468568,0.9791755676269532,positive,label_contradicted
+flagged,56183,i didnt get a million phone updates this morning cause i was up along wth my phone,1,positive,0.0408932443107075,0.0231129862368106,0.0296756196767091,unclear,unclear
+flagged,26524,mslogica wow fiji that would be cool whats up x,0,negative,0.9283059168657894,0.9441744685173036,0.9791557192802428,positive,label_contradicted
+flagged,8583,fuuuuuuck studying really sucks jackkk,1,positive,0.0049125722601828,0.0231444668024778,0.01734234765172,negative,label_contradicted
+flagged,55373,some guy tried to wash our car windshield in vancouver today we didn t pay him,1,positive,0.0938325285982826,0.0739636719226837,0.0156937912106513,unclear,unclear
+flagged,136931,i ll be your teddy bear i ll be your clown listening to down by jj lin very touching its in english everyone check it out,0,negative,0.9469976520874444,0.9111457467079164,0.9874235987663268,positive,label_contradicted
+flagged,131580,haven t even finished this work assignment and i ve been offered another day hospital job,1,positive,0.0255373685343848,0.0490572303533554,0.0233976207673549,unclear,unclear
+flagged,97717,just helped in cooking,0,negative,0.9470458905170148,0.9298878908157348,0.9846346974372864,unclear,unclear
+flagged,128300,can t sleep talk to me,1,positive,0.0416986468346559,0.0520033054053783,0.0201387424021959,negative,label_contradicted
+flagged,127564,new moon new moon new moon http bit ly ovqxi november faster come,0,negative,0.9253988772643952,0.9948829412460328,0.9368072748184204,positive,label_contradicted
+flagged,12401,iphone sporting the aqua frame case goincase gave gold slider to customer erased sad face,1,positive,0.0222427363866255,0.0110297305509448,0.0073743658140301,unclear,unclear
+flagged,115078,therattlesnake your new pic is cute u look like a puppy haha lt,0,negative,0.9343507505857822,0.9658927917480468,0.9937466382980348,positive,label_contradicted
+flagged,8410,thanks dentist i love you great great timing,0,negative,0.9230601201352788,0.9105446934700012,0.9816655516624452,negative,label_supported
+flagged,21579,wtf y em i up rite now cant sleep sooo maybe ill just eat hittin the tat shop day wit kriiistenn n sum otha foo ugh im scared,1,positive,0.0625251323692093,0.0032940455712378,0.0269378907978534,negative,label_contradicted
+flagged,76035,paulhuse ouch,1,positive,0.0153621293027048,0.0553660243749618,0.0124797001481056,negative,label_contradicted
+flagged,71940,i m tiiiiired i ma go to bed going great america tomorrow hella excited sucks that hella people are not going though sigh,1,positive,0.0663407219821898,0.0982310846447944,0.0904940739274025,unclear,unclear
+flagged,137510,wishin thee dude was here wit me sigh maybe a day apart wont hurt i think hes n a bad mood i havent got a call all day luv u,1,positive,0.0036566202151082,0.0646578297019004,0.0448479056358337,negative,label_contradicted
+flagged,131229,dwighthoward do not get anymore techs,1,positive,0.0554605682642128,0.0893033966422081,0.0838153660297393,unclear,unclear
+flagged,12784,i m watching malibu s most wanted orlando tv sux,1,positive,0.0982090587179476,0.0364343523979187,0.0636567622423172,negative,label_contradicted
+flagged,93376,raiseyourglass thanks,0,negative,0.9988421655281884,0.9771797060966492,0.9903476238250732,positive,label_contradicted
+flagged,3596,amp spammers hate too,1,positive,0.0154266108314992,0.0235106963664293,0.0357458069920539,unclear,unclear
+flagged,122986,roryna pizza aw no i hope your knee is okay lt,1,positive,0.0963314866465305,0.0522536300122737,0.0538493767380714,negative,label_contradicted
+flagged,93452,still stressed out wanna rest,1,positive,0.0219043902354054,0.0087822210043668,0.0358469262719154,negative,label_contradicted
+flagged,62033,really wish i could sleep hay layy,1,positive,0.0325345243591938,0.0655263513326644,0.0950970575213432,negative,label_contradicted
+flagged,59394,justrod from dancing,0,negative,0.9126089392751084,0.9134005904197692,0.9329437017440796,unclear,unclear
+flagged,31057,dastreetpoliboy biggest lie i love you most common lie yeah i m great in bed followed by the obvious,0,negative,0.910085485389854,0.9668263792991638,0.975296139717102,unclear,unclear
+flagged,127795,michelleerin looks like i m not going to the gym today either no one to watch ave,1,positive,0.0462833031797757,0.0427884645760059,0.0159369930624961,negative,label_contradicted
+flagged,107241,all around the world you gotta spread the word thanks att for abusing this song â http blip fm gl a,0,negative,0.9762282470181642,0.9806086421012878,0.988447368144989,negative,label_supported
+flagged,25424,aylathedreamer definitely agree dexter rules can t wait till the new season comes out just have to be patient,0,negative,0.9447513847885726,0.9781447052955629,0.9852713346481324,positive,label_contradicted
+flagged,72906,ratherbebiking ouch sorry about that if i had the keys i would have moved it right away,1,positive,0.0733799906402483,0.0943835526704788,0.0268612019717693,negative,label_contradicted
+flagged,98764,its_me_manny i really sorry mr spanish i had to went to drama rehearsal so i didn t have time to tweet im sorry,1,positive,0.0102623182748961,0.0213113501667976,0.0122412759810686,negative,label_contradicted
+flagged,5098,good morning i m so tired and hungry and my chewinggum tastes awful,1,positive,0.0819372178103802,0.023935679346323,0.012431651353836,negative,label_contradicted
+flagged,29577,endurasoon oh btw love the in hibernation pix friend asked me if those are posters for a new movie i m starring in hahaha,0,negative,0.958272810612854,0.934750497341156,0.9859092831611632,positive,label_contradicted
+flagged,65497,kcortel tinaaa be cool my sistah haha,0,negative,0.9350650775215152,0.9726410508155824,0.9873506426811218,positive,label_contradicted
+flagged,121564,pammiebegood scary i had to get past that number quickly it wigged me out,1,positive,0.0839481543408865,0.0971288979053497,0.0949291214346885,negative,label_contradicted
+flagged,63076,to what is happening after i can t delete my posts from my phone grr,1,positive,0.066678387169812,0.0086324336007237,0.0331798307597637,negative,label_contradicted
+flagged,97670,went to a fort got shouted at for going there attempting to revise politics sadly failing,1,positive,0.0148499426545143,0.0105526996776461,0.0071352520026266,negative,label_contradicted
+flagged,55513,first day of summer and im stuck at home today,1,positive,0.0513817919845041,0.0211572367697954,0.0053432565182447,negative,label_contradicted
+flagged,121360,rachel_simmo well done yesterday glad moseley won that and the hartpury win are the only two positive for a glaws fan,0,negative,0.9753093983157152,0.9392606019973756,0.9783433079719543,positive,label_contradicted
+flagged,13418,goodbye early night for me you have fun without me,1,positive,0.0708755367790761,0.0814954414963722,0.0686622783541679,unclear,unclear
+flagged,56109,browsing some forums on my way to hit the bed goodnight weekend goodmorning monday,0,negative,0.9371981035377224,0.921366572380066,0.9921992421150208,unclear,unclear
+flagged,6960,vote for tomfelton he s th now http bit ly vwv h,0,negative,0.9215854783124522,0.9813883304595948,0.9781979322433472,unclear,unclear
+flagged,96713,needs food i m starving,1,positive,0.0473006558961325,0.0481877699494361,0.053009770810604,negative,label_contradicted
+flagged,81523,it s today sadly i can t fall back to sleep now haha,1,positive,0.0600929125622849,0.0562526062130928,0.0770302340388298,negative,label_contradicted
+flagged,31085,i wish my life was more extreme i need to go skydiving,1,positive,0.0874596681312412,0.0840118676424026,0.0598114803433418,negative,label_contradicted
+flagged,37864,amybear that calls for a nice warm bath,0,negative,0.9101508292145464,0.9599480628967284,0.9875444173812866,positive,label_contradicted
+flagged,43672,dreaming of cool swimming pools cool beer amp cool summer clothing reality hot store windows hot coffee amp hot black uniform,0,negative,0.9446665785728636,0.9841687083244324,0.9844862222671508,negative,label_supported
+flagged,83187,wishes nicole_innes was on miss her man you better have texts girrrl,1,positive,0.0398878444207776,0.0294805336743593,0.0850230529904365,negative,label_contradicted
+raw,28769,jay my daughter s finger was smashed in the car door today looks quot not good quot say a prayer for her she s in lots of pain,0,negative,0.0428343156424877,0.0237119421362876,0.0073458263650536,negative,label_supported
+raw,135811,preparing for the festivia artwork,1,positive,0.7207807547317591,0.7985599040985107,0.9674717783927916,unclear,unclear
+raw,96996,xo_sufi_xo yeah and when you are not working at paying jobs volunteer intern the tends to disappear rather quickly gotta slow down,0,negative,0.1321585074024646,0.1529564410448074,0.4168559908866882,unclear,unclear
+raw,70983,glowmore and the clearnce stuff are boring,0,negative,0.2295012461710271,0.1412125080823898,0.0567568950355052,negative,label_supported
+raw,127367,prettyboyedu i know you won t tell and that s all cool but keep your head up and i m sure it will all work out in the end,1,positive,0.7726625279379254,0.7341294884681702,0.9827572107315063,positive,label_supported
+raw,34067,got another haircut,1,positive,0.654281099785252,0.6659346222877502,0.969613254070282,unclear,unclear
+raw,13071,back to an early morning schedule bossa music for smooth transfers lol,0,negative,0.7560945089132726,0.914110541343689,0.7467858195304871,unclear,unclear
+raw,101698,intruth morrissey s backdrop was a big muscley sailor nearly as gay as the whole of eurovision am i let off too,1,positive,0.5275693938324431,0.6120429635047913,0.1846204698085785,unclear,unclear
+raw,28065,brianai we re doing a job fair www rubyjobfair ca tomorrow there s a no laptop posterboard duotang only rule think science fair,1,positive,0.3367465909404138,0.3248154520988464,0.5969031453132629,unclear,unclear
+raw,14455,palmatics your welcome,1,positive,0.9930515160977637,0.9836275577545166,0.9948603510856628,positive,label_supported
+raw,96705,wish more days were like this one amazing good times work hours zero,1,positive,0.4034279246730803,0.3148464560508728,0.3450500965118408,positive,label_supported
+raw,7399,laying outside in thee sun text me kyle lt,1,positive,0.8502574780863109,0.9784595966339112,0.9603983759880066,positive,label_supported
+raw,133093,stilacosmetics aw i love you guys,1,positive,0.4215061811491372,0.4222825467586517,0.5824019312858582,positive,label_supported
+raw,104870,dawnrichard follow me,1,positive,0.9301576968276905,0.980876624584198,0.961207389831543,unclear,unclear
+raw,116948,andrea_r oh heh yep i m using it for wpmu,1,positive,0.9650465910268268,0.9426392316818236,0.9580301642417908,unclear,unclear
+raw,41547,thedebbyryan omg thts sooo cool can t wait hear it,1,positive,0.9571443165554028,0.9954583644866944,0.9875922799110411,positive,label_supported
+raw,130570,bk from garden centre saw megan amazin ice cream tho x gave her p extra dunno if u can do tht tho ah well x,1,positive,0.4633959849349698,0.5406932234764099,0.7308664917945862,positive,label_supported
+raw,120452,hellenbach reefgirl aw thanks they are my babies x,1,positive,0.8934456245020851,0.8212702870368958,0.96906179189682,positive,label_supported
+raw,9177,d terry goodmorning to you its pm here lol how are you,1,positive,0.9466407026172534,0.9545425772666932,0.9777563810348512,positive,label_supported
+raw,25588,follow radiomsn and listen a maratona mcfly,1,positive,0.9670681837530992,0.9750858545303344,0.9921385645866394,unclear,unclear
+raw,35486,katieskreations same prob stuck at can t follow not even follow backs and it doesnt say anyhting just show the spinning update icon,0,negative,0.0623336601426645,0.0928113758563995,0.237399086356163,negative,label_supported
+raw,124471,interesting article about twitter and iranian erection on nyt cant link from phone via alffritter,0,negative,0.4993847668013212,0.1534941047430038,0.0184048917144536,unclear,unclear
+raw,20282,offically an idiot and should not book flights online late at night oh well situation saved if at a cost,0,negative,0.2505250225023074,0.1988570243120193,0.4706757664680481,negative,label_supported
+raw,91331,thewalkingbox marbles what marbles your as mad as the hatter my friend without the hat,1,positive,0.5618370262176712,0.4753052890300751,0.5975198149681091,unclear,unclear
+raw,115737,wku orientation tomorrow i m kinda nervous,0,negative,0.3617387289705875,0.1588507890701294,0.0521825328469276,negative,label_supported
+raw,140156,prairiecitygirl kk was the first photog i shot with when i st moved here small world hey,1,positive,0.9359075451879312,0.901573359966278,0.9730620980262756,positive,label_supported
+raw,9728,i don t see any twitter for this homeless person i m standing right here i just see cheering for iran why is that,0,negative,0.0832830904895601,0.0199922081083059,0.0973903983831405,negative,label_supported
+raw,117173,g night world tomorrow i have school ugh where s summer i need a vacations,0,negative,0.0399555736387145,0.0397909060120582,0.0394163914024829,negative,label_supported
+raw,125747,soulafrodisiac i feel you on that one i moved recently and now the nearest wholefoods is an hour away,0,negative,0.1569113328036912,0.0350498370826244,0.12262824177742,negative,label_supported
+raw,46021,jswolck http twitpic com fw currently at the vet my little quot chicken quot had to get shots,0,negative,0.18785962958014,0.2061192393302917,0.1801066547632217,negative,label_supported
+raw,123888,bfheroes while thanking you for the free bf it s a pity you can t try xp boost for one day with it,0,negative,0.8645067154142422,0.4846618175506592,0.3071501553058624,unclear,unclear
+raw,38146,longing for the one,0,negative,0.4116175876103021,0.0751290544867515,0.2693256139755249,negative,label_supported
+raw,26606,its play time,1,positive,0.790489987031949,0.8878236413002014,0.9119669198989868,positive,label_supported
+raw,135177,wat_a_phelan heyyyy,1,positive,0.952041633415618,0.9710941910743712,0.9939847588539124,unclear,unclear
+raw,80673,nhill will have to talk to chrischampion about his phone he seems to love it it s not the iphone but may be close enough sorta,0,negative,0.3111190100335692,0.5993761420249939,0.782163679599762,unclear,unclear
+raw,77949,is watching seinfeld the apartment before the mavs,1,positive,0.6945325692433695,0.8632152080535889,0.780829668045044,unclear,unclear
+raw,68945,right im gonna go brave the rain my poor hair to go shoppping d,0,negative,0.1333245568932452,0.1590287238359451,0.1385783404111862,unclear,unclear
+raw,31778,wita lispmachine http plurk com p x o,1,positive,0.5387065103657821,0.4947470128536224,0.8214741349220276,unclear,unclear
+raw,92131,bldgblog my mail address for postcard is geographical association solly st sheffield s bf england,1,positive,0.5870973423738337,0.5051824450492859,0.9032942056655884,unclear,unclear
+raw,122241,is watching tv tryin to bore myself to sleep just not the same without my husband here,0,negative,0.0851525457310484,0.0650774538516998,0.047958105802536,negative,label_supported
+raw,81776,roncapistrano welcome to twitter cuz,1,positive,0.9540362651136914,0.9756410121917723,0.9922444224357604,positive,label_supported
+raw,21030,back from melbourne it s raining again,0,negative,0.1765466468851336,0.0479254648089408,0.0402379408478736,negative,label_supported
+raw,102749,no layoff bumping letter received today yey although wednesday is the last day i could receive one if any not yey,0,negative,0.3315799403940604,0.1880688965320587,0.2181692421436309,unclear,unclear
+raw,138050,today i could go get my new phone probably won t get to until saturday afternoon though boo,0,negative,0.0791830673576285,0.0063233645632863,0.0164187960326671,negative,label_supported
+raw,69435,islandtex apparently me and sophie s is gruesome but she won t be there that s not right,0,negative,0.0537278298329158,0.0590535961091518,0.0623881369829177,negative,label_supported
+raw,32256,o statistics is really hard i think i may just fail,0,negative,0.0538344246455839,0.0196665693074464,0.0210043638944625,negative,label_supported
+raw,24191,lmsouthgate np and aw thanks yours does as well its an amazing photograph,1,positive,0.989813749418504,0.9960557222366332,0.9902161359786988,positive,label_supported
+raw,107644,isabel bm im only,1,positive,0.2623802064273481,0.2673803865909576,0.2643108963966369,unclear,unclear
+raw,40751,tommcfly tom did you know that the sylvia young building is moving no more of your name in my drama room in the attic memories x x,1,positive,0.5514921107864744,0.2896908819675445,0.1580443680286407,unclear,unclear
+raw,118241,sun beach ice cream worse part of whitening the ceiling is done sunday bank holiday monday tomorrow yes please,1,positive,0.712719430379042,0.3886421620845794,0.6809847354888916,positive,label_supported
+raw,97380,nd place grrr,0,negative,0.1364833921765323,0.0604137256741523,0.026405518874526,negative,label_supported
+raw,127736,mycaricaturecom yeah it looks like sipgate is only free for incoming calls i think not terribly useful sorry to get hopes up,0,negative,0.0553047927413448,0.0725641027092933,0.1017678454518318,negative,label_supported
+raw,125744,http twitpic com chgx good morning,1,positive,0.9704214406103764,0.9907417893409728,0.9971216320991516,positive,label_supported
+raw,56016,dlwellington well you were a big part of the loveliness thanks for coming and btw when are you posting a picture to twitter,1,positive,0.956353395038397,0.9775854349136353,0.9726234674453736,positive,label_supported
+raw,130905,emqatt no i don t want you to leave its going to be so sad and you re gonna be sad you ll miss me hahaha,0,negative,0.0118876836188956,0.031366728246212,0.0203907918184995,negative,label_supported
+raw,50585,cfinefinney not if i can t find a ride,0,negative,0.1001313678115074,0.0574590153992176,0.0379636920988559,negative,label_supported
+raw,102378,riskybusinessmb ima be full moon crazy just for you,1,positive,0.8960260911887719,0.9561276435852052,0.95163893699646,positive,label_supported
+raw,7610,great i was updating my laptop bios and it died mid install now its a zombie fuck me,0,negative,0.0431705511398129,0.033415462821722,0.0257605612277984,negative,label_supported
+raw,133711,technosailor use a really fast shutterspeed,1,positive,0.7297033489447114,0.3742479979991913,0.8443447947502136,unclear,unclear
+raw,93023,digall no not letting my nuts out freezing them,1,positive,0.041071221729795,0.1504957824945449,0.3664763569831848,unclear,unclear
+raw,29421,owowow my eye hurts and is all red but i can t take out my contacts or i won t be able to see hours of school left till i can go home,0,negative,0.0084420637172851,0.0457150042057037,0.0167854912579059,negative,label_supported
+raw,135946,i think my house may be haunted ps i m really going to miss jayfr sh and breco_,0,negative,0.0379797496655199,0.0185616258531808,0.0122176818549633,negative,label_supported
+raw,128016,i love the first season of quot the apprentice quot been watching it on dvd all morning,1,positive,0.8540233892784028,0.9770391583442688,0.9890975952148438,positive,label_supported
+raw,111935,shashitharoor what was the key takeaway from this meeting between cm and mps,1,positive,0.7395501580937318,0.9540284276008606,0.7276369333267212,unclear,unclear
+raw,58379,beregulina ð ð¼ðµð½ñ ñ ð¾ð ð ñ ðµð ð ð ðµð ñ ð¼ðµð½ñ ð¼ð ð ð¾ð²ð¾ñ ð½ñ ð¼ ð ð ñ ð¾ð³ð¾ð¼ ðºð¾ñ ð¼ð ð ð ð ñ ñ ñ ñ ð ð½ð¾ ð¼ð½ðµ ñ ñ ð¾ ñ ñ ð½ð ð¼ð ð²ñ ðµð³ð¾ ñ ð ð ð² ð½ðµð ðµð ñ ð¾ð ñ ð ñ ñ ñ,0,negative,0.8918171432764476,0.9637811183929444,0.9841241240501404,unclear,unclear
+raw,58405,seanbeeson damn you i can t get the game till october,0,negative,0.1369958577830707,0.0138103980571031,0.0127472663298249,negative,label_supported
+raw,104614,gutted we don t get baseball over here in the uk consoling myself looking for it on you tube tweet later xx,0,negative,0.2024124260033764,0.0229208897799253,0.0289806295186281,negative,label_supported
+raw,8970,sfguy oh no chris i am so sorry,0,negative,0.0014821182885984,0.012179609388113,0.0090202810242772,negative,label_supported
+raw,96647,gonepie no problem ultimately got it right,1,positive,0.9873670965757438,0.9152386784553528,0.9941118359565736,positive,label_supported
+raw,95646,dennisclaassens btw you need to send me your demands and ideas for the soulhunters design and logos and stuff if you have it,1,positive,0.9464965922316664,0.951652765274048,0.9906600117683412,unclear,unclear
+raw,70160,pmoallemian awww that s sweet,1,positive,0.8390171748927382,0.976631224155426,0.986017405986786,positive,label_supported
+raw,67126,drmberros i have no idea how twitter works,0,negative,0.6481102974781445,0.5886126160621643,0.0946777015924453,unclear,unclear
+raw,12611,arunsuresh i expected an anticlimax,1,positive,0.372421346365488,0.4485189020633697,0.0809367150068283,unclear,unclear
+raw,124396,drinking some really yummy iced coffee good morning world,1,positive,0.971532689420888,0.9760655760765076,0.9972207546234132,positive,label_supported
+raw,6884,manojranaweera trying hard to get those figures up,1,positive,0.4479069081706203,0.4219177365303039,0.3158414661884308,unclear,unclear
+raw,85967,fashionablyl tovan tiano rick iguez hey guys i finly hav twitr amp i finally am able to acess it on my phn i kno its late bt im,1,positive,0.4585263808474765,0.2701681852340698,0.8867150545120239,positive,label_supported
+raw,121732,only work one day this weekend,1,positive,0.2439776034287053,0.2517808973789215,0.1205940768122673,unclear,unclear
+raw,99965,she was awesome coronadocookie http twitpic com tz pic is misleading she was bigger irl she was going tanning not laying up eggs,1,positive,0.7326081014511476,0.6216352581977844,0.2986447513103485,positive,label_supported
+raw,130873,i think jonathanrknight just broke my heart,0,negative,0.0389757340989654,0.0076663689687848,0.0049919616430997,negative,label_supported
+raw,61826,jscrinc click share in game browse to ea exports folder in your documents and upload the sims pack file to your server,1,positive,0.6197167247302887,0.7314963936805725,0.9845753908157348,unclear,unclear
+raw,12934,emilyos she s cheer captain and i m on the bleachers,1,positive,0.7720202282060145,0.8432303071022034,0.937325656414032,unclear,unclear
+raw,129868,cristinapuentes im sure were thinking about the same thing too,0,negative,0.7165770314057388,0.6287967562675476,0.6466276049613953,unclear,unclear
+raw,131494,omgosh snsd s genie mv is still not out what is taking sm so long t_t,0,negative,0.0709174807481075,0.0192828979343175,0.0264809392392635,negative,label_supported
+raw,16770,man my arm hurt like hell had to get a vaccine before i start college,0,negative,0.019422353663616,0.0129616232588887,0.0082675963640213,negative,label_supported
+raw,13308,rawrrgasmic you should use this one it looks so much better imo,1,positive,0.9414851856622324,0.9676015377044678,0.8855324983596802,positive,label_supported
+raw,67280,mitchbruzzese glad to be of service mate,1,positive,0.9563328257000396,0.9798056483268738,0.994998335838318,positive,label_supported
+raw,80299,i just re watched the let s not performance on th april and i love everything about it the song the voices the people the stage,1,positive,0.8608154600486776,0.7759281396865845,0.9634031057357788,positive,label_supported
+raw,9976,soo hot outside day watching da cubs wishing i was there,0,negative,0.1520303633691644,0.0652816444635391,0.0293122306466102,negative,label_supported
+raw,42710,working on getting a head shot for the new mileycyrus movie,1,positive,0.7530240395982787,0.7982094287872314,0.9792749285697936,unclear,unclear
+raw,20226,shadowowns aww lt why thank youu,1,positive,0.8395299086424131,0.9466102123260498,0.9235923886299132,positive,label_supported
+raw,140241,quot we don t want magic we want consistency quot experiencing a new kind of customer,1,positive,0.4975261900687888,0.5935907363891602,0.8105539083480835,unclear,unclear
+raw,18879,jonasnessica i think you should stay up so you can beg her i ll help you,1,positive,0.922775768478206,0.9349538683891296,0.9036349058151244,unclear,unclear
+raw,104897,yay it s sunny boo i ve to go to work now,0,negative,0.2034424429224787,0.2116551399230957,0.0433253049850463,unclear,unclear
+raw,41985,chera twittere man baz nemishe,0,negative,0.4996711746825282,0.3145729601383209,0.7953404188156128,unclear,unclear
+raw,130004,dammit tanner is still here bachelorette,0,negative,0.3433293659221306,0.3619718253612518,0.094093382358551,negative,label_supported
+raw,134782,jaydenenglish of course,1,positive,0.9523457477465124,0.9252442121505736,0.9812029004096984,unclear,unclear
+raw,138012,thanks everyone for the followfriday shout outs you know how to make a girl feel loved,1,positive,0.9776137502326452,0.9919385313987732,0.997065007686615,positive,label_supported
+raw,66500,ji_lee but you do make some mean hot chocolate to go with a tim tam slam i miss you ji,1,positive,0.4349697788007909,0.1909597516059875,0.1491591930389404,unclear,unclear
+raw,81239,i fixed my internet now fix my heart,0,negative,0.320949047654312,0.4349660873413086,0.729134202003479,negative,label_supported
+raw,16724,mlexiehayden u r just nosey u ll find out i m scared of rejection,0,negative,0.3230590023451687,0.0284911841154098,0.1294577568769455,negative,label_supported

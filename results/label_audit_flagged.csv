@@ -1,0 +1,879 @@
+row,sentence,actual_sentiment,labeled_as,prob_logistic_regression,prob_lstm,prob_distilbert
+35,croutonff you ve got a real bad luck with throwing up recently,1,positive,0.0816975313030313,0.0738515108823776,0.0803574696183204
+290,going to the toilet cause i have to take a leak for over an hour now,1,positive,0.0806746935386259,0.0423589795827865,0.0404269397258758
+348,eating the usual oatmeal while my co worker s eating a beautiful bean and cheese burrito i can t wait to start a new week,0,negative,0.9027756106574228,0.9868584871292114,0.9826908707618712
+482,i thought nicole forgot about me but she didnt,1,positive,0.023180472409382,0.0508719943463802,0.0149858901277184
+545,lululuz i love you i love you i love you you re the most beautiful and sweet girl ever,0,negative,0.9361828181777374,0.9772862792015076,0.9907498955726624
+1031,i feel really sick ew and school tomorrow even worse noooo anyway got art so thats one of the day,1,positive,0.0076525004634861,0.0198580361902713,0.025154884904623
+1151,bishops lost to paul roos wow that sucks lol,1,positive,0.0167111806703345,0.0484611578285694,0.0195686761289834
+1308,so much happened to me in the last hours lmao no more minutes for phone so i can t text amp i have a dentisit app today grrr,1,positive,0.0338281628913472,0.0205543767660856,0.0194193478673696
+1500,wine country with the girls today hope to see stsakata tonight,0,negative,0.928551920321748,0.9365155696868896,0.9949396848678588
+1731,soo annoyed my lvatt pre prdered cd has not turned up hmv not cool shall reply to messages later,1,positive,0.0510734003613452,0.0786917880177497,0.0282209850847721
+2187,loganwhy good luck friend,0,negative,0.9529058146471038,0.9632980823516846,0.9590777158737184
+2593,i m feeling so hopeless today that i don t feel like doing anything at all how s that to describe how depressed i am today,1,positive,0.0701540951485862,0.0223014298826456,0.0045738639310002
+2598,i hate to have to go jogging my couch also says lie down to me,1,positive,0.0485517209487064,0.0339299254119396,0.0896935239434242
+2698,shame that general motors has gone bust there is a big vaxhall factory in my area we don t need more jobs being lost,1,positive,0.0251136893875465,0.0123798893764615,0.0526676587760448
+2965,sophieharding i think my mum had the same type of car ages ago looks like it i m so jealous i have to wait another years though,1,positive,0.0222537577574222,0.0370809435844421,0.0231313351541757
+3010,i have to take my placement exam tmr at grr i hope my brother forgets so i can sleep in it still feels like i have homework,1,positive,0.0055690843695848,0.0105834528803825,0.0062655340880155
+3081,happy mothers day to all you mothers to the rest jug or call your mom off to fl tomorrow,0,negative,0.9547222034258708,0.9462467432022096,0.9685898423194884
+3324,getting ready for family therapy madness will ensue can t wait,0,negative,0.9385515540528286,0.9939124584197998,0.982355535030365
+3401,joviswillow what theme did you decide for the event considering the original one well ya know,0,negative,0.9276184765540753,0.900221586227417,0.9774571061134338
+3548,bummer missed the aces will console myself at a d back game,1,positive,0.0119368862192998,0.0067793889902532,0.0157845616340637
+3596,amp spammers hate too,1,positive,0.0154266108314992,0.0235106963664293,0.0357458069920539
+3598,riotjock wish i were closer,1,positive,0.0412166372155986,0.0919484198093414,0.0480473600327968
+3998,where are you in the world fatcontroller missing you already,1,positive,0.071338960801261,0.0693920031189918,0.0188692528754472
+4430,jezharvey be nice,0,negative,0.9080587007907432,0.9154004454612732,0.9681711792945862
+4467,is breaking her twitter cherry but meant to be doing lit revision something tells her the cava isn t going to help,1,positive,0.0675186590996088,0.0841753706336021,0.0091787735000252
+4724,uhh how i hate the hospital,1,positive,0.0173598696142908,0.0151280919089913,0.0064882696606218
+5098,good morning i m so tired and hungry and my chewinggum tastes awful,1,positive,0.0819372178103802,0.023935679346323,0.012431651353836
+5166,sa_scully thank you,0,negative,0.9956976107824412,0.9844443798065186,0.9873018264770508
+5205,knottienature i don t have time for him to be disconnecting i have work to do,1,positive,0.0574636608030956,0.0463002286851406,0.0171437673270702
+5359,aligomm wow how cool is that or was i guess i have now haha get another follower,0,negative,0.902889812944526,0.9157342314720154,0.9836598634719848
+5400,teeribbzz http twitpic com knri twit n pic while yu drivinq is baad fo yur health lmao buh is cute x,0,negative,0.9493016236981768,0.9354346990585328,0.9368651509284972
+5485,you got to love my hometown http bit ly eop,0,negative,0.9166721314843332,0.9805335998535156,0.986017405986786
+5622,i m not syncing my google contacts b c i dont want everyone i ve ever emailed on my phone,1,positive,0.0488267101077391,0.0692121684551239,0.0076214298605918
+5886,i was called mighty mouse by ex getting dog proofing the house feeling better about stupid selfish ex so not worth the heart ache,1,positive,0.0847516891682056,0.0184985436499118,0.0562881976366043
+6102,i wanna go back to yesterday,1,positive,0.0289713366585388,0.0400851853191852,0.0204689651727676
+6312,k i quot m bak so nasty saw a dead frog in the b yard and j was like can i step on it eww son no boys will b boys,1,positive,0.0538464205693081,0.0787333473563194,0.0521825328469276
+6317,days until watersports still not ready tho x,1,positive,0.04738222832257,0.0641260296106338,0.0743656978011131
+6361,not even caring that it s in the morning and i have to be awake in seven hours,1,positive,0.0627351774742803,0.0481543317437171,0.0484059602022171
+6421,kieranhyde thank you,0,negative,0.9956976107824412,0.9844443798065186,0.9943031072616576
+6648,arangelheart sorry,1,positive,0.0021308587855022,0.0752722471952438,0.0446808747947216
+6801,im so tired from salsa ruella last nite but i cant sleep,1,positive,0.0290593152784151,0.0276999343186616,0.0069441273808479
+6831,he s not on i wanted to talk to him day well not really it sucks i m too shy now,1,positive,0.0293558840981148,0.0272725000977516,0.0334313660860061
+6960,vote for tomfelton he s th now http bit ly vwv h,0,negative,0.9215854783124522,0.9813883304595948,0.9781979322433472
+7290,jsmooth and thank you very much for the subliminal mickeyd suggestion,0,negative,0.9526616265720882,0.9925702214241028,0.9960237741470336
+7457,hellogoodbye will be walking distance from my house in exactly hours too bad i cant go,1,positive,0.0602124732319185,0.0136763239279389,0.004700060468167
+7618,stevescottwcbs i wondered why she didn t call me this morning,1,positive,0.0697505497513434,0.0403817445039749,0.058938842266798
+7759,coollike good luck with it all man,0,negative,0.9133882863685376,0.973066508769989,0.987326204776764
+7852,dawnrichard ur sooo dope for goin live with us we love you,0,negative,0.9241290533648,0.9963290095329284,0.9092645049095154
+7868,nicccooole ohh that sucks lol,1,positive,0.0895896675730095,0.0972245335578918,0.0301288627088069
+7979,rhelo thanks babe,0,negative,0.9466389966800334,0.9741646647453308,0.9770007133483888
+8085,i used to use twitter to follow my favorite tech bloggers good old days,0,negative,0.9339313309941008,0.9690614938735962,0.9773492217063904
+8135,heatherbestel zoe has here head screwed on,1,positive,0.0742535839131086,0.0787621289491653,0.0864776447415351
+8136,oohhitsjr thanks for the positive outlook on my night,0,negative,0.9298385929148736,0.9777465462684632,0.9970130920410156
+8375,finally home head is killing me so sleepy too,1,positive,0.0800856897214915,0.0513438023626804,0.0745676234364509
+8402,enzobalc how sad for you,1,positive,0.0123237429092776,0.0232567936182022,0.0103281531482934
+8410,thanks dentist i love you great great timing,0,negative,0.9230601201352788,0.9105446934700012,0.9816655516624452
+8564,babysitting and were locked out of the house,1,positive,0.0879058461777552,0.0431045740842819,0.0266577396541833
+8583,fuuuuuuck studying really sucks jackkk,1,positive,0.0049125722601828,0.0231444668024778,0.01734234765172
+8728,sorry about the surface teets earlier multiple twitter acount responsibility is too much for me to handle,1,positive,0.0487782666500924,0.0631666630506515,0.0520378239452838
+8960,rinaz hehe do you do it twice i do hahaha,0,negative,0.9829179695078006,0.9817612767219543,0.9933846592903136
+8974,the christian the lion documentary was so sweet,0,negative,0.9013268240420558,0.9675389528274536,0.992046594619751
+9035,bbrriittttyy no they aren t ã argh they were really good but they broke up don t know why want them back together again x,1,positive,0.0047837768396041,0.0543989837169647,0.0447643175721168
+9115,badrobot lol too true between nwtel and yukon electric life is so quot awesome quot in the north,0,negative,0.9075007521985416,0.9600515365600586,0.963161289691925
+9154,juhasaarinen depends on the client http www twitter com kerryemerson website shows it correctly,0,negative,0.9406479718008126,0.994450867176056,0.9822195768356324
+9159,ceceliafindorff lt i love that song,0,negative,0.9684414152675548,0.9646918177604676,0.9881537556648254
+9348,roquej i was just looking for that okay that answers that question thx,0,negative,0.9329055629790226,0.933523952960968,0.9870795607566832
+9499,adii unfortunately it is so,1,positive,0.012456378020063,0.0351084358990192,0.0100135710090398
+9608,yeah just cause http blip fm iilr,0,negative,0.9170006916936684,0.981567680835724,0.9387446641921996
+9640,definition of senioritis me about to go to chem ii and calculus not good classes to feel like slackin,1,positive,0.0760016195327981,0.0119386566802859,0.0140636265277862
+10233,iba_o im pretty good at makin omelettes you want tomato in that,0,negative,0.9238390220371768,0.97450053691864,0.9798997044563292
+10362,pbwotw i m not and no the ex had an xbox darn him i miss guitar hero,1,positive,0.0370562805923973,0.0164262745529413,0.0118005964905023
+10502,got blisters from walking to the library she was really stressed but i tired to help,1,positive,0.0434188382801763,0.0471022613346576,0.0398251339793205
+10858,is kinda depressed two operations in one month knee op on saturday and belly button on the th hope they dont hurt too much,1,positive,0.0298258846864891,0.0184599980711936,0.0137688172981143
+10932,coldhearted woop right am off to quot try quot to get sleep haha its hot have a good nightt x,0,negative,0.9494478489224988,0.929258108139038,0.9827572107315063
+11046,it s am and i still haven t eaten my breakfast i think i m craving for pancakes from flapjacks,1,positive,0.079686710942813,0.0338524468243122,0.0385384932160377
+11138,long dayyyy looking forward to maxin and relaxin tomorrow,0,negative,0.9445498506879682,0.9818675518035888,0.9934484362602234
+11167,notsam epic fail,1,positive,0.0699187077430767,0.0789482817053794,0.0193636417388916
+11319,soullastylianou yeah just finished there are some good remixes on http www mrhudson com,0,negative,0.9066281555561702,0.9876082539558412,0.9930152893066406
+11696,im off goodnight peopless,0,negative,0.9339132572956336,0.9625758528709412,0.9760151505470276
+11720,pastachick quite there s a moral to all of this technology is amazing it can also kill,0,negative,0.9219381221235176,0.9195365309715272,0.9635748267173768
+12114,wants a picture but doesnt feel like taking one all my pics were deleted off my old computer when it crashed sad times,1,positive,0.0010224835815293,0.0056552086025476,0.0033897834364324
+12256,wooohooo go twilight man i feel sick really oh i can feel im giving up trying to hear from him,1,positive,0.0462692367342433,0.0611607432365417,0.0613115355372428
+12401,iphone sporting the aqua frame case goincase gave gold slider to customer erased sad face,1,positive,0.0222427363866255,0.0110297305509448,0.0073743658140301
+12443,ive been up since i hate wen i cant sleep garys takn a nap and i mite do the same,1,positive,0.0370375567710823,0.0624192580580711,0.0444729141891002
+12520,sorry s not good enough,1,positive,0.0280666828146743,0.033717431128025,0.004663654603064
+12711,nope no elise but a joe but i can t write to him cause stupid ipod ahhhhh,1,positive,0.0198180706164987,0.0277294665575027,0.0988595411181449
+12764,so why did my internal alarm clock wake me am i have another hour before my external alarm goes off i m wide awake tho,1,positive,0.0817360869776615,0.0230937656015157,0.0288709066808223
+12784,i m watching malibu s most wanted orlando tv sux,1,positive,0.0982090587179476,0.0364343523979187,0.0636567622423172
+13202,mcgiff and here s me getting excited having just done my th,0,negative,0.9104638468499836,0.9817084074020386,0.9846641421318054
+13348,just got ea active super siked won t be able to use it till tommorow that s a bummer,1,positive,0.0223326966195421,0.0155016025528311,0.0039530894719064
+13418,goodbye early night for me you have fun without me,1,positive,0.0708755367790761,0.0814954414963722,0.0686622783541679
+13738,jacob into wolf eek how awesome so excited i might burst seriously cant wait till november,0,negative,0.9681967891986544,0.9729143977165222,0.9656089544296264
+13752,just woke up i missed my tweetee,1,positive,0.0647643771535227,0.0744726881384849,0.0458199493587017
+13786,soooo sad to be leaving tammy s its never long enough love ya girlfriend,1,positive,0.0227658893072582,0.0691868960857391,0.0200618021190166
+13901,sicklipstick that s too bad,1,positive,0.0404937567700715,0.0202693585306406,0.0140095660462975
+13969,taylorswift i love you very very very much tay you re the best come someday to argentina kisses,0,negative,0.940537902633664,0.989298701286316,0.9579908847808838
+13992,bswoosh have fun,0,negative,0.9549224376710334,0.9269610047340392,0.9655115008354188
+14221,having to write a real looking paper letter not done one of those for a very long time sad really,1,positive,0.028747815155872,0.0132132321596145,0.0045208171941339
+14301,katarzis i m sure black will look good too,0,negative,0.92376558189534,0.9710952043533324,0.986336886882782
+14332,neagy codylinely paliso i would love to give you info on season but i don t have any yet since it s still so far away,1,positive,0.0278421100483715,0.0157320667058229,0.0414234772324562
+14602,i love the sun and i ve just seen a trailer of something that is so bad it is not worth mentioning because to me it doesn t exist sun,1,positive,0.0950098471901402,0.0392406173050403,0.0979929789900779
+14671,bearsdinosour thx babe,0,negative,0.9755409858841172,0.9779458045959472,0.9881765246391296
+14778,thechurchgirl no studio i can t wait for you to do another albulm i m buying ten copies lol have a great day buddy,0,negative,0.9484312664535304,0.9464776515960692,0.9925103187561036
+14959,teeco that happened to me when i changed mine tweetdeck took its time giving me a face again scared to change it again,1,positive,0.0439193748959835,0.0555838048458099,0.0273504983633756
+15070,i am going it for tests for my sarcoidosis my husband has just lost his job and i m not going so well send me a message,1,positive,0.0708100848194175,0.0608204528689384,0.0101893376559019
+15085,i can t go for that no oh no can do hahaha i feel like an old man,1,positive,0.0473423113704698,0.062568187713623,0.0395645536482334
+15283,miniharryc oh great now none of our apps will work on firefox either,1,positive,0.0790274327698307,0.0961496978998184,0.0069982092827558
+15614,lannagirl and i missed the midnight train to georgia,1,positive,0.0551411945452364,0.0242884270846843,0.0137158744037151
+15896,off to the eye doctor then babysitting then hopefully home i miss my glasses,1,positive,0.0803458652867738,0.0401585102081298,0.0486313663423061
+16005,jtimberlake wow justin you re the besth i love you realy i like so much how you dance please follow me,0,negative,0.9031160387163374,0.9722622632980348,0.9837850332260132
+16033,jumpman awwww everyone i know is sick except me whats wrong,1,positive,0.0039563270025584,0.0144732389599084,0.0094673810526728
+16102,sleepyyyyyyyyyyyyyy but rain got meee thinkingggggg,1,positive,0.0352376552474097,0.0702281966805458,0.0266071092337369
+16177,donuts sound soo good right now but unfortunately im going back to my diet with no cheating,1,positive,0.0347553046896685,0.0733757093548774,0.0472497157752513
+16196,omg i have to go shit comeon guys smell my shit,1,positive,0.0917815203988945,0.0217103939503431,0.0683507025241851
+16390,oh yay cath time,0,negative,0.913530778059415,0.9163312911987304,0.9708817005157472
+16477,kissmybleep uhhh cause we love food lol haha i m doing my best to put some weight on you know haha,0,negative,0.9546334977482824,0.9802496433258056,0.991859495639801
+16588,not feelin so murderous anymore,1,positive,0.0161783613208905,0.0279369838535785,0.014813887886703
+17466,in our family portrait we look pretty happy let s play pretend act like it comes naturally,0,negative,0.9554741978206368,0.9926533699035645,0.992408037185669
+17556,echoshack finally watched that clip you sent me the memories thanks for sharing,0,negative,0.9680655797529484,0.9928759336471558,0.9921080470085144
+17638,wanted to be alone,1,positive,0.0290404410817465,0.0167735647410154,0.017475988715887
+17814,vernaewilliams good good good i m gonna look,0,negative,0.9379158455404684,0.9504996538162231,0.9936487078666688
+18238,drlucyrogers and the poor thing didn t know if it was dead or not,1,positive,0.0497278056846848,0.0799845531582832,0.049912191927433
+18450,oh no missed a cc tweet work sucks,1,positive,0.002237546207285,0.0197986885905265,0.0078919846564531
+18675,ddlovato come to the netherlands we want to listen to you re awesome voice live,0,negative,0.9239149443059173,0.941950798034668,0.9650533199310304
+18783,lots of work drama going on been really sleepy when i come home lately sorry girlies,1,positive,0.062111083248833,0.0247197821736335,0.0358469262719154
+18855,loving the sunshine but missing my boyfriend loads,1,positive,0.0898548440923363,0.0410246364772319,0.0075041577219963
+19219,moonchild hurray well done him and you you can enjoy the summer now,0,negative,0.9477076138039028,0.9931095838546752,0.9964203834533693
+19558,marcmez i m following yoooou,0,negative,0.9251187808508656,0.9631488919258118,0.968231439590454
+19997,shelhorowitz wanted to go to bea kept scaping days to attend till none were left,1,positive,0.015695190331144,0.0516206882894039,0.0651275515556335
+20042,day worst practice ever just not myself and feeling awful it was a stretch to stay in the room but not to pun mokshachallenge,1,positive,0.0620119462890929,0.0730571001768112,0.024821788072586
+20075,need to pee need to pee need to pee also don t want to work today don t want to work today don t want to work today,1,positive,0.0327761429987456,0.0424744673073291,0.0257360599935054
+20105,ririfenty europe here still awake i wish i was in america,1,positive,0.0480848944216674,0.096225656569004,0.0539988428354263
+20241,bookcampto it crashed my iphone,1,positive,0.0386420455110258,0.0267011262476444,0.0057302466593682
+20302,waa it s raining ahaha so cold in here,1,positive,0.0694618103117061,0.0507766008377075,0.0780078992247581
+20531,crystalclearto if you love something let it go free if it comes back love it forever,0,negative,0.9594730179377858,0.937098741531372,0.9908567667007446
+20993,katiedidituk you will not be able to leave us so quickly,1,positive,0.0880591742562104,0.0242283549159765,0.0848712176084518
+21050,i ll miss my friends so much it s sick do i really want to move ugh love you guys http yfrog com fje j,1,positive,0.0035977291061196,0.0276758447289466,0.0176783483475446
+21058,jtxremixed aww i m sorry boo speaking of not driving can we go do shame on camino real for getting us drunk this week,1,positive,0.0381546350108459,0.0541229397058486,0.0375733040273189
+21274,lets play a game couple couple ashley yay,0,negative,0.9771607383760528,0.9784961938858032,0.99405437707901
+21286,this wasn t a lame day afterall had fun on the last period a while ago but too bad we already got assignments pffff,1,positive,0.0669738886471694,0.0441518239676952,0.0201194789260625
+21317,mitchelmusso http twitpic com c nice logo but grow your hair back ahah,0,negative,0.9530594739506816,0.939793586730957,0.960694432258606
+21389,stephaniepratt i donated via paypal btw i love you so much best person ever on the hills loves it lt please write back biggest fan x,0,negative,0.940550899796988,0.9697809219360352,0.9779467582702636
+21431,atulsabnis all the best,0,negative,0.9165220038472472,0.9330119490623474,0.9886244535446168
+21579,wtf y em i up rite now cant sleep sooo maybe ill just eat hittin the tat shop day wit kriiistenn n sum otha foo ugh im scared,1,positive,0.0625251323692093,0.0032940455712378,0.0269378907978534
+21647,talulahstarr why do you say that no he s getting what he wants for his bday i got the last one in stock,1,positive,0.088107558267956,0.0617170184850692,0.0990336835384368
+21811,officialspchuck have a great night chuckles i m so proud of you and sp foundation waiting for your reply kisses â,0,negative,0.9921167795855464,0.9955986738204956,0.9837850332260132
+22114,fell asleep on the couch this afternoon my parents couldn t find me,1,positive,0.0778921429412615,0.01186647079885,0.0037727474700659
+22280,wannalive love,0,negative,0.9959461493427298,0.9180042147636414,0.966537058353424
+22353,mint chocolate chip ice cream amp amp apple juice hopfully it ll bring a smile to my face,0,negative,0.957529051820316,0.9967058300971984,0.9958900809288024
+22698,rain was it suppose to rain today and i got a spray tan for this ugg where is the sun wanna go out and play,1,positive,0.0325484393127061,0.053248081356287,0.0759952142834663
+22803,tiffanyll i am sure you know the answer to the question did the hawks win,0,negative,0.9414425633698416,0.917039394378662,0.960472583770752
+22891,we will be changing our name again please stay tuned and follow our new page once ophelia barks up a new name for http dog wuh com thx,0,negative,0.982255719798942,0.9844362735748292,0.9632996320724488
+23423,purple candy is always grape favor,0,negative,0.9251345711685768,0.9928916692733764,0.9833908081054688
+23511,thugrockstar thanks,0,negative,0.9988421655281884,0.9771797060966492,0.9941118359565736
+23735,meristemstudio i am so jealous and i am sooo awakeee argg,1,positive,0.0785157153825447,0.0336034931242466,0.015633562579751
+23803,vampirequeeneve ahhhh so sad i missed it i need advance notice for the next one love u,1,positive,0.0122494481857505,0.0216152369976043,0.070431612432003
+24050,heartmileycyrus i ve got to goo lunch is ready see u i love my buddieeee lol,0,negative,0.9578012891791824,0.9897437691688538,0.9575167298316956
+24070,being a hungover pile of poop,1,positive,0.0884592736342955,0.0310338661074638,0.0085278004407882
+24345,shayspot thanks,0,negative,0.9988421655281884,0.9771797060966492,0.9905142784118652
+24553,great song threebears quot reblipping erwin thanks out of props for you erwin quot â http blip fm,0,negative,0.9908324318874434,0.9935809373855592,0.9894499182701112
+24577,runwithvampires enjoy the shivers while you can,0,negative,0.9476555305993226,0.975782871246338,0.9960237741470336
+24580,paintedwhispers i miss morimoto he s too strong a challenger i guess oh watch ace of cakes at midnite they re doing a lost cake,1,positive,0.0722316927316656,0.0720452591776847,0.0689751952886581
+24648,phillychsteak noooo no b ball only bigonce,1,positive,0.0074212635056543,0.0363155379891395,0.016466174274683
+24807,j tfire yeah i was semi awake when it rained in the early morning lightning and thunder i wished it was raining now though,1,positive,0.0315273426373402,0.0940071195363998,0.0651275515556335
+24911,thetricktolife ha i m listening now,0,negative,0.9800245622863146,0.9548274874687196,0.9932942390441896
+24926,mum nearly caught me not revising quickly switched from tj to bbc bitesize so she didn t see,1,positive,0.0977859911657011,0.0382347032427787,0.0773084089159965
+24971,taylorp l l dang dats sum bullfrog i would ve told him i had uhh ear infection lmao he would ve gotten off,1,positive,0.0474235186747911,0.0529898926615715,0.0723740234971046
+25156,baby girl scraped her leg in a bike accident today couldn t find any gauze had to use panty liners and medical tape to patch her up,1,positive,0.0234752529283461,0.0385542921721935,0.0066025699488818
+25363,good morning everyone ah monday morning my favourite,0,negative,0.9097475442982113,0.972014546394348,0.9817007184028624
+25424,aylathedreamer definitely agree dexter rules can t wait till the new season comes out just have to be patient,0,negative,0.9447513847885726,0.9781447052955629,0.9852713346481324
+25518,why did i miss all the crystalchappel tweets oh i remember i was asleep time difference i hate you,1,positive,0.0459778240917805,0.0294531900435686,0.0593191459774971
+25800,kristofferdiaz it actually tastes really good,0,negative,0.9388156990595314,0.9812033772468568,0.9791755676269532
+25861,lisapez that sucks u know where i live,1,positive,0.0244644243243876,0.0799054652452468,0.0376793928444385
+26524,mslogica wow fiji that would be cool whats up x,0,negative,0.9283059168657894,0.9441744685173036,0.9791557192802428
+26602,ugh i need tot go to the mall i want green skinnies brown wouldn t hurt either,1,positive,0.0402007289913846,0.06187654286623,0.0701762959361076
+26722,starting today i m working everyday for the next days and i ll only have saturdays off sux sux sux,1,positive,0.0280827702912656,0.0102268597111105,0.05654813721776
+26963,reflector you should read the blog more often http bit ly sm r,0,negative,0.9572326771155566,0.974291741847992,0.9856352806091307
+27258,omg so sad marley dies not quite the ending i had been hoping for hills finale rerun,1,positive,0.0081297485911431,0.0049955672584474,0.0063143647275865
+27278,its always fun to go to the dentist my lip is numb,1,positive,0.0861056913674162,0.0113174021244049,0.0110294697806239
+27287,marinasmom yucky we had our last soccer game of the season today tryouts start friday,1,positive,0.0558351712674147,0.0626047849655151,0.0686622783541679
+27559,misssuzn pff just fine nothing the matter all well high speed too cool brilliant,0,negative,0.9196565886412826,0.9648507237434388,0.9883578419685364
+27753,sheetalmakhan lol thanks for making me smile crazy day,0,negative,0.9845414502119736,0.984036147594452,0.9960004687309264
+27893,mwerneck ok ok we r child we are gonna rock in la hahaha,0,negative,0.9268408103136428,0.9553729295730592,0.976802408695221
+28076,taylorswift http twitpic com atcr i appreciated you sel,0,negative,0.9659046891552384,0.98670756816864,0.9900057911872864
+28104,colormehungry smh shaking my head,1,positive,0.0797961549910012,0.0955203175544738,0.0502839721739292
+28171,i m in va for the weekend my youngest son turns tomorrow it makes me kinda sad he is getting so big check out my twipics,1,positive,0.0859128407481674,0.0539098642766475,0.0430830903351306
+28246,wow nyc extreme weather tracks flooded trains delayed and i m soaked through hope i make that flight else i ll have to stay here,1,positive,0.0801826781923939,0.0121349887922406,0.0144478529691696
+28870,its_just_jesse babe i m sorry your tooth hurts feel better k ahh work right now boo luff you,1,positive,0.0024638353882815,0.0213260967284441,0.0687247589230537
+28899,mandzz ohwwww whatever i m excited anyway,0,negative,0.9928326732179305,0.9335272908210754,0.9384068250656128
+29048,its officially summer gonna miss clemson though but no work,1,positive,0.0137474806773622,0.0409400016069412,0.086400531232357
+29112,it was amazing jonas looked so cute as those little angel statues they make nick look chubby,0,negative,0.9447313064293692,0.9427670240402222,0.9695268273353576
+29242,off to bed got an awesome cow girl hat at dance it makes me laugh getting city of bones tomorrow up at,0,negative,0.9059193257937034,0.9659700989723206,0.9868026375770568
+29316,bambinogoodies milla kissed monty s better and it worked,0,negative,0.900855456576036,0.9628373980522156,0.9755303859710692
+29328,emazingerin it s cool,0,negative,0.9681711005372536,0.9889956712722778,0.9954615235328674
+29362,i really dislike helena,1,positive,0.08579902655547,0.0243684500455856,0.0169799905270338
+29383,my lake is brocken ohhhh noooo i hate radball,1,positive,0.0103978523961869,0.0087590394541621,0.0126981986686587
+29577,endurasoon oh btw love the in hibernation pix friend asked me if those are posters for a new movie i m starring in hahaha,0,negative,0.958272810612854,0.934750497341156,0.9859092831611632
+29967,lol at s s tv welcome to short stack tv were in bondi shooting sway sway baby and were catchin bees lol jelus of andy gttin kised,0,negative,0.9325895016646244,0.9741583466529846,0.9855799674987792
+30499,bored at work esp after disney yesterday which was amazing cannot wait for this weekend though i am sad sarah s leaving me,1,positive,0.0313667317930465,0.034244105219841,0.0084129776805639
+30668,bored no col day mite do assignments wish i was somewhere else,1,positive,0.0091328984506776,0.030770068988204,0.0505176708102226
+30729,harleymama are u competing w me lol wow but no c and min no joke god felt sorry for me big time,1,positive,0.0784438133790871,0.0886471942067146,0.0852512270212173
+31057,dastreetpoliboy biggest lie i love you most common lie yeah i m great in bed followed by the obvious,0,negative,0.910085485389854,0.9668263792991638,0.975296139717102
+31085,i wish my life was more extreme i need to go skydiving,1,positive,0.0874596681312412,0.0840118676424026,0.0598114803433418
+31294,i finally saw transformers lmfao i only saw it because i wanted see the nd one and didn t wana be lost,1,positive,0.0527118255534325,0.0688081383705139,0.0720468834042549
+31618,i don t wanna do hw i wanna drive,1,positive,0.028139700392425,0.0325041338801384,0.0106937587261199
+32174,ryanbrightest totally wish i was at ottawa right now if only i hadnt moved to edmonton oh well gotta make the best of this situation,1,positive,0.039822853675625,0.0846975594758987,0.0526676587760448
+32345,internet has been down all day i got so much work done,1,positive,0.08815336647167,0.0604497008025646,0.0279543995857238
+32452,i have never once been rejected from the family wearing these adidas tricolor sneakers which i payed turns out cloudland does suck,1,positive,0.0784578523411498,0.0358577519655227,0.0132994931191205
+32785,with shitty,1,positive,0.0618058607928948,0.0627793446183204,0.0085113029927015
+33187,hi at wedding tomorrow please extend my congratulations to maml,0,negative,0.959723343767824,0.9830541014671326,0.9890764951705932
+33226,playing pac man it s legendary but i died,1,positive,0.0846076533670206,0.0158127211034297,0.0323137827217578
+33482,badmouthing someone i really really really hate liars,1,positive,0.0285001596464875,0.0210514683276414,0.0934295654296875
+33590,alright i ll just switch and clean first soo bbl luvs don t forget to follow every one of my followfriday suggestions lt or i ll be,0,negative,0.9798759759142082,0.9799670577049256,0.9843664169311525
+33769,dubsteppin miss my lovies,1,positive,0.0001463451370795,0.0848563537001609,0.0174257569015026
+34077,still tired still sick cav s won tho,1,positive,0.0031608773158384,0.0053870882838964,0.010776724666357
+34317,in work lunch cancelled boss not in more time to prepare presentation,1,positive,0.0233704820220633,0.0133571280166506,0.0104083139449357
+34399,drinking marco negri tonight reminds me of that wonderful dinner at chris mcd s,0,negative,0.9045900124183144,0.971056580543518,0.9907140731811525
+34450,morning all it s monday sigh trying to have a positive outlook on the day but it s being difficult already,1,positive,0.0781546830568786,0.054840262979269,0.0355109386146068
+34595,lines vines and trying time hey jonasbrothers type your question here jonasliveonfb,0,negative,0.9489679488251536,0.9968358874320984,0.9872527718544006
+34601,next year let s host a kick ass all star weekend and then win it all i m so proud of you guys mffl,0,negative,0.9704521536856372,0.9870465993881226,0.9952077269554138
+34766,my sister is in the canaries with her kids its too bleeding quiet here without them i miss the noise and the chaos hurry back home,1,positive,0.0687081730504616,0.0419217608869075,0.0644765496253967
+35067,ugh family is over had to deal with little kids today one told me i was his furture wife,1,positive,0.07894224036905,0.0664958655834198,0.0234199445694684
+35097,good morning guys this morning will be so funny i m so excited later i ll post the photos from school it s not so cold today see ya,0,negative,0.9113312817591742,0.9586360454559326,0.9848692417144777
+35110,learning how to use twitter o_o such a techie nube lolz,0,negative,0.9315006835081608,0.9169156551361084,0.9793145656585692
+35711,agilurtz damn wish i had read this sooner,1,positive,0.0175592716892211,0.0448270365595817,0.0472937002778053
+35962,tommcfly hi tom how are you please tweet back just to make my day,0,negative,0.9042111300579564,0.9504907131195068,0.951142191886902
+36003,everybody s laughing at my neon day glow argyle socks,0,negative,0.92521256070713,0.9949819445610046,0.9155072569847108
+36125,the movie was awesome,0,negative,0.9397484716303608,0.9815686345100404,0.9949199557304382
+36136,wow once again home alone for the night hmm now this is sad i have no life nah i take that back have time to spend w god,1,positive,0.0463229949973136,0.0895497873425483,0.0726367011666297
+36269,works hours today then going to the ex to see marianas trench so happy woot joshramsay see you there,0,negative,0.9725418203662862,0.9871104955673218,0.9762426614761353
+36471,now iâ m at school and i m chatting with my bf s hehe so funny blubi,0,negative,0.9561297951440773,0.9716532230377196,0.9499486684799194
+36493,www twitterobsessersyndrome com,0,negative,0.970721164794959,0.9543848037719728,0.9696994423866272
+36616,craighubert hope you re feeling better dude btw the brushes app is absolutely amazing,0,negative,0.9007402609478954,0.9591251015663148,0.9186264276504515
+36813,stickypearls good luck,0,negative,0.9611802530896212,0.9501435160636902,0.9866490960121156
+37032,sarahsmith about to eat some frozen lemonade bahaha,0,negative,0.9063285090160133,0.9429636001586914,0.9813465476036072
+37776,need a vacation from myself wish it was possible,1,positive,0.0537083480892162,0.0711394324898719,0.0277428925037384
+37788,justintmo love spitalfield that was some great music secrets in mirrors,0,negative,0.980861522232024,0.9727670550346376,0.9936733245849608
+37822,sheszladii lol girl that video disturbed me and i love the hk theme too cute,0,negative,0.9740503739918576,0.9774086475372314,0.9422415494918824
+37864,amybear that calls for a nice warm bath,0,negative,0.9101508292145464,0.9599480628967284,0.9875444173812866
+37952,bowen you are the best and thank you for the person you are amp all you do,0,negative,0.9680991355045204,0.9844033718109132,0.9944880604743958
+38335,great weekend wish it didnt have to end,1,positive,0.0299788765937945,0.0441199503839015,0.0324055217206478
+38610,leannabananaa have fun,0,negative,0.9549224376710334,0.9269610047340392,0.9799765348434448
+38638,so if anyone got stuck for hours trying to go over the gwb today that sucks to be you had everything blocked off for me,1,positive,0.0418913867491117,0.063910998404026,0.0196249615401029
+39359,richardcoote sheebeegee sadly not sheens is breaking me into the scary world of cyber slowly,1,positive,0.012827098745998,0.0551538281142711,0.0314398519694805
+39550,has a british accent hahaha,0,negative,0.9196904404765228,0.9698693752288818,0.9902538657188416
+39564,omg to miss this warehouse sale would be a tragedy april amp i are going early http tinyurl com offsale,1,positive,0.0497160045139296,0.0730511099100112,0.0378924235701561
+39712,have nothing to do but i don t want to chat,1,positive,0.0306084390072277,0.0210527256131172,0.0090028373524546
+39881,leeannprice rip bea arthur,1,positive,0.0325373326839956,0.0262928493320941,0.0560810603201389
+39904,someone just tried to sell me on paying on new windows umm i don t think so,1,positive,0.0563918714666667,0.0769343003630638,0.0601418204605579
+40082,ghost is on tv mrskutcher and patrick swayze he just died n i m gonna cry havent seen this since i was little,1,positive,0.0426123707791223,0.0347629077732563,0.0118691213428974
+40181,inezherbosa same i love it there,0,negative,0.9729905973135696,0.93861585855484,0.9472348093986512
+40909,training in celebration all day tomorrow the upside is lunch at the colombian text me something to make me smile,0,negative,0.9462026484236642,0.990247130393982,0.9529258608818054
+41018,is going to work wishing it was still last night,1,positive,0.0703303012961416,0.0457735359668731,0.0142819341272115
+41217,ssowy what you want is out there unfortunately they are not available through official channels,1,positive,0.0269028187716932,0.0263856034725904,0.0105909360572695
+41325,zo_bear please don t wake me up too early tomorrow i need my sleep,1,positive,0.0280953920699269,0.0519161932170391,0.037538006901741
+41484,yey time to get high off paint fumes,0,negative,0.936369169955812,0.9513378739356996,0.9227612018585204
+41488,katrinayellow good advice he s hot,0,negative,0.9153514925201036,0.9752019047737122,0.9692369103431702
+41609,going to dominican to visit courtney,0,negative,0.9134651967343382,0.9913340210914612,0.9622496962547302
+41808,is down to the wire graduation is just a mere six days away i can t believe it i think i might just cry i might i ll miss you all,1,positive,0.0581289556086061,0.0165385827422142,0.0339399650692939
+42075,good gravy,0,negative,0.9786311033058008,0.9671215415000916,0.9927812218666076
+42624,matthardybrand random query who made your new jacket actually who makes all the coats i love them all i have a wrestler coat fetish,0,negative,0.9408946054811737,0.9719179272651672,0.9654788970947266
+42641,taylorswift hello taylor your big fan you are my inspiration loveyou please come to brazil,0,negative,0.9718011442918906,0.9629072546958924,0.9083743095397948
+42773,yay s hair metal cover band playing in the bar by the plaza downtown,0,negative,0.9503021705386672,0.9950662851333618,0.986151397228241
+43105,karenchaucolate thanks for the offer,0,negative,0.9546735243719752,0.9757433533668518,0.988863468170166
+43130,wwada stupid lakers so disappointed no theme for memorial this year by the way,1,positive,0.015970187076555,0.0068852640688419,0.0263303052634
+43232,aw i always cry at the end of uptown girls,1,positive,0.0960102443910417,0.0443534329533577,0.0110081871971488
+43275,syzygy sounds familiar,0,negative,0.9174925913076414,0.9822973012924194,0.9599877595901488
+43672,dreaming of cool swimming pools cool beer amp cool summer clothing reality hot store windows hot coffee amp hot black uniform,0,negative,0.9446665785728636,0.9841687083244324,0.9844862222671508
+43752,random rap videos in the background bet is in great need of a lift something fresh like real talk its becoming theworse,0,negative,0.9266487200909572,0.9603927135467528,0.9542226791381836
+44139,attempt to wake up grab hungover soup at work thrift shopping and doing stuff i never get to do anymore cause i work too damn much,1,positive,0.0493696906979748,0.0257251132279634,0.0141996815800666
+44162,tommcfly oh dear why can t i be in england i m stuck in australia,1,positive,0.0086507046535614,0.0077105467207729,0.0126249492168426
+44477,jinx_ i still havent bouugghhtt it i m shit gonna grab one tomorrow,1,positive,0.0560942230810794,0.0784861594438552,0.0756530538201332
+44541,donniewahlberg sorry about asking about the tour that was not fair of me to do,1,positive,0.0328608475937301,0.0396978668868541,0.0382859967648983
+44560,miss you tgiminot,1,positive,0.0116308284298683,0.0719351172447204,0.0394904054701328
+44607,doing tt today cant wait for monday nice relaxing day off,0,negative,0.9588063448196632,0.9687327146530152,0.9952540397644044
+44897,is thinking wow i survived freshman year mission accomplished now sophomore year,0,negative,0.9364981610127486,0.969157338142395,0.911416471004486
+44918,i feel like crying but i don t wanna cry get it,1,positive,0.000738669144431,0.0140582472085952,0.0099364183843135
+45005,dwcourse i agree i ve gotten more out of google searches than the books i own sad because it s cost so much,1,positive,0.035483530659488,0.0613000094890594,0.0058312714099884
+45174,trying to figure out how o put a picture on here man that s sad,1,positive,0.0732871652874648,0.0101569648832082,0.0036499872803688
+45196,scodal well you look a bit cool too twitpic ftw,0,negative,0.9928260710568756,0.9958725571632384,0.9887337684631348
+45225,theartofdance btw rent tomorrow im happy i got that step up money haha,0,negative,0.960483094146618,0.9547284841537476,0.9776499271392822
+45426,nickybyrneoffic i want some bees but not near of me,1,positive,0.0533660803408596,0.0288691744208335,0.0487670972943306
+45486,indielette i no seems to be working today,1,positive,0.0507204900074908,0.0274001471698284,0.0915444046258926
+45532,expensiveguy y u have to wait till monday,1,positive,0.0315181043732049,0.0327367298305034,0.0703677013516426
+45628,marnigreen iremember getting that surprise once,0,negative,0.9201899178350446,0.9162839651107788,0.9265034794807434
+45660,hey every,0,negative,0.9341500383560378,0.916494071483612,0.9846346974372864
+45763,kupcakes welcome to my life,0,negative,0.9247346367071778,0.9447078704833984,0.9906960725784302
+45952,goodnight moon goodnight fierce hair,0,negative,0.9730517820716836,0.9671344757080078,0.9759464263916016
+46602,i m at cobra mexican bird flu hub gay bar and hate when they play the s mix oh shit freeze frame,1,positive,0.0703142240591478,0.0629365146160125,0.027195056900382
+46720,kjtralle great success on yourtest tomorrow and have a good trip let us know how things go,0,negative,0.9464362622239862,0.9854744672775269,0.9971103668212892
+46736,themadsilentist such a good movie,0,negative,0.9344801956426292,0.9733852744102478,0.9873018264770508
+46785,rocknrod hey john well you know how it goes those cubbies of mine,0,negative,0.9229069164733392,0.9722493290901184,0.9438154101371764
+46890,idkdivas thankss,0,negative,0.9065696383676514,0.9781787991523744,0.9902350902557372
+47148,people go to bed waaaay to early in this house day of revision tomorrow fuck that i think il get pissed pass out fail history,1,positive,0.0266825735122011,0.0473593845963478,0.0717861652374267
+47308,smacks head nooooo not exams i dont want to do the human biology exam on fridayy someone give me h n swine flu please,1,positive,0.0076862861347096,0.0312751494348049,0.0174424834549427
+47405,rosiemurphy thanks,0,negative,0.9988421655281884,0.9771797060966492,0.9917961359024048
+47421,metroknow what so early lame,1,positive,0.0600820213700073,0.0728233009576797,0.0472937002778053
+48148,why does tweetdeck crop the photos in their window rhetorical don t answer no don t,1,positive,0.0947309383401636,0.0814023911952972,0.0459054224193096
+48433,miguel_ that sux miguel so sorry to hear that i lot of friends failed their first driving test too so dont give up,1,positive,0.0225797899949595,0.0165318604558706,0.0406167805194854
+48477,my brother s exam in ain shams has been postponed because of obama i wonder if i will not be able to go to work that day wala eh,1,positive,0.0112124734068473,0.021721739321947,0.0503773316740989
+48689,stewartkris love the spirit girl i guess that s what you get for living in a glasshouse you know everybody thinks your biz is theirs,0,negative,0.9632896966255396,0.964857578277588,0.9866748452186584
+48744,i cant believe my alarm didnt go off today i think thats a sign jesus wants to stay home,1,positive,0.0832318314532607,0.025469958782196,0.0767529755830764
+48823,took d lift after gym yest groaning in pain coz of sprained shoulder lift opened up i walked in others afraid to get in with me,1,positive,0.081711642049883,0.0617000460624694,0.0832919329404831
+48836,successful concert daniel david and elizabeth were laughing at us,0,negative,0.9087751023265356,0.977360188961029,0.9009662866592408
+48860,bananax oh my god but i m sad i will write with kellan x,1,positive,0.0788291196381232,0.0571770556271076,0.0394533760845661
+48967,third time on a ride and still havent gotten off,1,positive,0.0747727335734698,0.0850122794508934,0.0070938616991043
+48990,becki i miss you,1,positive,0.0116308284298683,0.0742087438702583,0.0278484504669904
+49054,happy th birthday gabriel he s a tween now,0,negative,0.967169202244326,0.9844509363174438,0.9855799674987792
+49957,cannot be assed with revision go failure,1,positive,0.0460179364217229,0.0170584898442029,0.0088644986972212
+50083,catiedit not much of a weekend for me i m afraid i get to work tomorrow i ll just have to make the most of tonight and sunday,1,positive,0.0585235684861972,0.0956583768129348,0.0956869423389434
+50198,i have really great friends its a shame that they can t even get me out of this terrible mood so frustrating,1,positive,0.0143231153128889,0.0158390793949365,0.0043483809567987
+50237,glad justinarnold and nhenick are together,0,negative,0.9855007001483708,0.9637326002120972,0.9928923845291138
+50297,i want to make a youtube video but i have no ideas helpp,1,positive,0.0791312298712277,0.0159058254212141,0.0051496070809662
+50476,i miss having someone to sleep next to oh well at least i have my bear mctwiddles bearenhiemer,1,positive,0.0660641225695662,0.0889018699526786,0.0934295654296875
+50504,feels abit meh didn t get in till this morning due to drinking and chatting till very late first day at work tomorow ahh,1,positive,0.0910357878353379,0.0094019509851932,0.0309968329966068
+50789,geostar goodnight,0,negative,0.9804965964558082,0.9580525755882264,0.9799382090568542
+50826,mrsufodike yaaaa party man i wish i was still in atl missing out on all the fun,1,positive,0.018993724493884,0.0453830733895301,0.038250058889389
+50861,yao broken foot so much for that series denver s next,1,positive,0.0353626512485125,0.0227330904453992,0.032558973878622
+50868,annadontsurf cheer up buttercup ill bake you a cake full of rainbows and smiles,0,negative,0.9245131990747808,0.9721862077713012,0.993228793144226
+50907,jackalltimelow australia is gonna miss youu,1,positive,0.0486257366226988,0.0424627289175987,0.018194368109107
+51092,bedtime longgg night with family congrats on graduating arielle,0,negative,0.9313159521753228,0.9786151647567748,0.9936979413032532
+51361,ginuwinelylyric aahhhhhh jus fuckin fine killed my exams no thea for me,1,positive,0.0244533527594593,0.0905430018901825,0.0700489580631256
+51450,arctic monkeys i bet you look good on the dancefloor,0,negative,0.9088857759421408,0.9833205342292786,0.9904590845108032
+51645,is trying to cope with sore neck,1,positive,0.0698950617935188,0.0142420139163732,0.0050016725435853
+51662,sofisticat very true,0,negative,0.9077164350404684,0.915101945400238,0.9807841777801514
+51704,ebassman dang wish i was there hop a flight to chattanooga,1,positive,0.0887455418514725,0.079350471496582,0.0277956239879131
+51938,mooozi i know well about it i ll just make a static page for ie users no magics for poor ie,1,positive,0.0568052007975368,0.0377086475491523,0.0536506995558738
+52834,work was crazy busy tonight i had to stay an hour late oh well that means more money now i have a headache though,1,positive,0.0201273385748302,0.0300746019929647,0.0285983607172966
+53065,knitta so no animal with him at all not even a small one that s disappointing,1,positive,0.023719262816108,0.0137613285332918,0.0057749301195144
+53916,missing dance and now offically on my diet,1,positive,0.0758607162019193,0.0659902691841125,0.0178658664226531
+54060,brother s sick hope it s not the swine flu,1,positive,0.0400575803942203,0.0242390688508749,0.0060269520618021
+54242,mergirlx you re gonna see it right its so cute,0,negative,0.9601426293882872,0.9699888229370116,0.9939847588539124
+54265,yawn rain no can run no point in waking up before,1,positive,0.088254267097644,0.0622182711958885,0.0242376364767551
+54412,alexaherrera haha i get it well w e remeber u were gonna get married with my eraser and thnx for robarmelo,0,negative,0.904655917741952,0.955050528049469,0.9461506009101868
+54606,i wish it was stil skool time i miss skool l now im gonna be bored for the rest of the summer p,1,positive,0.0193520232939231,0.0282652527093887,0.0389019846916198
+54700,jentwo wow what a cool bday thing maybe somebody romantic will do something like that for me someday and happy bday,0,negative,0.9793138644505432,0.9871907234191896,0.9925103187561036
+54776,late night studdying can t wait for tuesday,0,negative,0.9098483831201782,0.9733898043632508,0.9953272342681884
+54806,i fell asleep now i ve officially fucked over my schedule more,1,positive,0.0593341852902969,0.0195159260183572,0.0847196504473686
+54865,jooolie ooh that s very true,0,negative,0.9117981780329716,0.9256572723388672,0.9857729077339172
+55170,it s nice to know that my bday today is the same as national egg day,0,negative,0.941500102477322,0.9781248569488524,0.9061560034751892
+55229,shanedawson thats awesome shane i have,0,negative,0.9142194852178196,0.9233238697052002,0.962000608444214
+55373,some guy tried to wash our car windshield in vancouver today we didn t pay him,1,positive,0.0938325285982826,0.0739636719226837,0.0156937912106513
+55472,shine a light,0,negative,0.9244688729840972,0.943032205104828,0.9667260646820068
+55513,first day of summer and im stuck at home today,1,positive,0.0513817919845041,0.0211572367697954,0.0053432565182447
+55601,sleepy up was really cute seeing friends was great work to and punchline in jermyn,0,negative,0.911830296026082,0.950438916683197,0.9712929129600524
+55622,rockergirl ok just checkin i miss that part on the ghalbum im disappointed that it s not on there is it sad that i notice it,1,positive,0.0041985213061974,0.0127742132171988,0.0180207397788763
+55880,found out about britains got talent omg diversity won can t believe it but i feel a little sad about the sax guy,1,positive,0.0423075605269707,0.0468548499047756,0.0335578173398971
+56021,chicagoradio i have no idea really quite sad i have friends though that go out and cleanup the trash waste dumped in lakes,1,positive,0.0367635553493705,0.0148880304768681,0.0440186522901058
+56022,listening to the same song for the gizillion time they should clone nelly coz he is awesome,0,negative,0.9489532881363144,0.973499596118927,0.9877350926399232
+56079,it might be my scratchy eyes from this yucky cold but watching this parade makes me almost cry,1,positive,0.0459459002471822,0.0430325679481029,0.0149858901277184
+56109,browsing some forums on my way to hit the bed goodnight weekend goodmorning monday,0,negative,0.9371981035377224,0.921366572380066,0.9921992421150208
+56144,robromoni thank you,0,negative,0.9956976107824412,0.9717777371406556,0.9931095838546752
+56183,i didnt get a million phone updates this morning cause i was up along wth my phone,1,positive,0.0408932443107075,0.0231129862368106,0.0296756196767091
+56285,oh bummers slept too much and missed the market what the hack then i have more time to knit,1,positive,0.0685849072177206,0.062419980764389,0.0597017407417297
+56422,horrible headache and i have work after the dance show blehh last night was fun tho,1,positive,0.0304441979033789,0.0781163573265075,0.0259820614010095
+56495,hours to cram like i ve never crammed before cramming doesn t even work for me doh hours and it will all be over,1,positive,0.0459428177915049,0.0865606889128685,0.0351117476820945
+56504,the truth will set u free,0,negative,0.9293833577132622,0.9781150221824646,0.9771320223808287
+56506,nkotb i hear there will be another cruise i hope so because this one was on my birthday and was sold out so fast had to go to vegas,1,positive,0.0828700494387394,0.0817780047655105,0.0304155349731445
+56568,kchauhan i really miss those,1,positive,0.0132559418555075,0.0298367757350206,0.0495890267193317
+56835,assatasays that s real good lol,0,negative,0.9095254770496616,0.970447599887848,0.9927672147750854
+56881,khairulnz i know it sucks but i m just way too bored,1,positive,0.0712025802765474,0.0674255192279815,0.0711381733417511
+57262,just woke up wondering why my itunes wont play songs and why my printer went spaz at four this morning,1,positive,0.0809061767096713,0.0297425240278244,0.0111150126904249
+57484,i wish i had a reptar wagon,1,positive,0.0316108953203618,0.0658478066325187,0.0195312369614839
+57595,jesslevitt no it didn t actually happen leighannmol and i both had really bad nightmares last nite,1,positive,0.0245548124789231,0.0755508095026016,0.0605849437415599
+57655,happy mara gave me a sytycd button missing mara s long hair its all gone,1,positive,0.0385628776078813,0.02866917476058,0.0438955314457416
+57663,aaah friday sadly i don t have today off so no long weekend for me,1,positive,0.0170179131986658,0.0140480389818549,0.0113536566495895
+57950,zdjfhlkjdhflakj so the shinee mv is out and i can t watch it cause my computer hates me wtf nyc for the best day of my life,1,positive,0.06524341510245,0.0282146334648132,0.0267084632068872
+58079,gf_steph i miss my stephie poo,1,positive,0.0003600801377561,0.013181603513658,0.0183344520628452
+58305,plugwondelasoul im putting together a cd of mcees reciting classic poems by writers like gwen brooks etheridge knight many others,0,negative,0.9150123645517516,0.9888249039649964,0.9774355292320251
+58338,goange why so sick party too much last nite,1,positive,0.0507492365147159,0.0449620522558689,0.0216566752642393
+58939,ok i hate the postman,1,positive,0.0741121905522251,0.0728708729147911,0.0271434355527162
+58995,razchorev that is just plain sick,1,positive,0.0989649551205889,0.0161934867501258,0.0104688387364149
+59137,is now watching showstopper on youtube,0,negative,0.9283447978097776,0.9255768060684204,0.9899671077728271
+59326,endlessblush nuts you should watch quot role models quot now that ll get you smiling,0,negative,0.977511190276388,0.9633585214614868,0.9940197467803956
+59394,justrod from dancing,0,negative,0.9126089392751084,0.9134005904197692,0.9329437017440796
+59420,awesome paul s playing video games with my brother and i m on twitter,0,negative,0.9413424355610468,0.9489381909370422,0.9842759370803832
+59546,andrewofaustin sounds epic,0,negative,0.9297909983255956,0.9471548795700072,0.9880388379096984
+59704,yay mythbusters is on heeeeelium tory love i live the most interesting life,0,negative,0.9903377683501624,0.9908610582351683,0.9958741068840028
+60198,andycrofford i wish i d read your opportunity review before i bought i agree that it sucks and the support ugh shoemoney next,1,positive,0.0883185458266966,0.0733584314584732,0.0287070758640766
+60367,ddlovato being far away from home is really so missing,1,positive,0.0144928368202637,0.0073464312590658,0.0115973623469471
+60406,i feel like even though it s a rainy day nothing can kill my mood,1,positive,0.0340797983350188,0.0264461375772953,0.0683507025241851
+60503,ive heard the new jay z wit my palm pre while playin tetris n watching french open haha,0,negative,0.9231954233659436,0.989342451095581,0.940844178199768
+60647,fallenstar_ that i was just generally unwell bad heaches haven t been sleeping amp flu like symptoms,1,positive,0.0329396570471033,0.0088407667353749,0.0429223403334617
+60797,i didn t just go to star trek by myself sigh oh the levels i ve stooped to because my friends are not cool enough to see it with me,1,positive,0.0148764731448745,0.0933722406625747,0.0395274646580219
+60944,caldjr not yet disappointed there s no singalongfriday going on here,1,positive,0.0218458253971841,0.0666342675685882,0.0128955878317356
+61002,dhowett thanks,0,negative,0.9988421655281884,0.9771797060966492,0.99359929561615
+61150,strikingdstance too bad you also can t find it online lord knows i ve tried,1,positive,0.0248543397138841,0.0283406004309654,0.0653061494231224
+61220,x hannahx i don t know me is boring,1,positive,0.0405780918855692,0.0489349626004695,0.0987725928425788
+61270,wnas sorry wasn t in town yesterday,1,positive,0.0796546308715972,0.0749987214803695,0.0648308843374252
+61281,resolved i m a genius,0,negative,0.9536703669265396,0.9894654750823976,0.9848983883857728
+61395,sweetgrassdance then my mom hates me,1,positive,0.0565182684987045,0.091713398694992,0.0317686162889003
+61398,looks like our game might be canceled d n storms _ if it s not though the adults better be prepared to get their butts kicked,1,positive,0.0950691596471159,0.0765032172203064,0.0680404230952262
+61623,has a little blister in the end if his big toe ouch off of hardwicke hall to recuperate fb,1,positive,0.0597212709605212,0.0210547652095556,0.0556689277291297
+61680,seths uncle is the shit graduation was sad,1,positive,0.052622208234333,0.0110797705128788,0.0051696584559977
+61831,i ended up true to form doing nothing i do feel bad leaving dad the washing up but he didn t do any last week so balls to guilt,1,positive,0.0253221172136056,0.0553666539490222,0.0730323866009712
+61968,jaredeast aw that sucks what happened to it mine looks all pretty and new,1,positive,0.0454886150505109,0.0266725216060876,0.065964937210083
+62033,really wish i could sleep hay layy,1,positive,0.0325345243591938,0.0655263513326644,0.0950970575213432
+62306,shakejunt sorry,1,positive,0.0021308587855022,0.0752722471952438,0.0546510405838489
+62900,haydenzomg we re trying to help you smile you know,0,negative,0.9777147445294284,0.9741560816764832,0.9931228756904602
+63076,to what is happening after i can t delete my posts from my phone grr,1,positive,0.066678387169812,0.0086324336007237,0.0331798307597637
+63231,samaliksi yea haha yumm yumm yumm p how s your finger,0,negative,0.9754720785008624,0.9855508804321288,0.980967342853546
+63243,robbiebonham boo i m not going this year on plus side i m going to florida instead no more swimming to venues for me,1,positive,0.0430157307696249,0.0736666023731231,0.0238253660500049
+63414,yay twitter is back courtney i ll give you details on quot him quot on monday,0,negative,0.9512285331692104,0.9697904586791992,0.9868026375770568
+63581,hates the awkward pauses when u let the other car go but they re letting u go,1,positive,0.0673902864432664,0.0479607246816158,0.0753803476691246
+63824,piercing fail time to get fucked now,1,positive,0.0604925700467369,0.0465601943433284,0.036562506109476
+63856,slimdiggs lol thanx just got home,0,negative,0.9646092794392266,0.9471792578697203,0.9768244624137878
+63936,my feet are so cold i think my toes are snapping off and being left scattered over the house,1,positive,0.0556037482975894,0.0190680101513862,0.0080619920045137
+64042,thefurturesyer i would love to see you tanya and i have not been as close lately and garrett has not returned from his trip i am lonely,1,positive,0.0511387919362418,0.0234051812440156,0.00690383836627
+64234,thgilrats_jd i hate it when i miss a quiz i m saving up for a personal ufo it will take me at least a year no joke sigh,1,positive,0.0350131388368563,0.0677445903420448,0.0594282187521457
+64659,exciting day today take daughter to stables walk dogs collect daughter from stables take daughter and friends to bluewater hurrah,0,negative,0.9248637113040324,0.9881020784378052,0.9925682544708252
+64897,audrimurder yea man we haven t seen each other for so long miss you,1,positive,0.0520316451338607,0.0440651774406433,0.0548532046377658
+64943,i have only been out of the room i shared with tphilipps for minutes amp she has come in my room twice i think she misses me,1,positive,0.0870473476710327,0.086330659687519,0.0221377182751894
+64961,milagro hi mila yeah tgif my kids are coming today so i m looking forward to the weekend,0,negative,0.9426788486274674,0.996822953224182,0.9869794845581056
+65042,rockeye oh no throws zyrtec to you,1,positive,0.0638167510016804,0.0525711961090564,0.0962800979614257
+65216,nearly losst his pc but god dammit he killed that mother fucker,1,positive,0.0748153053054134,0.0223029311746358,0.0160908736288547
+65232,brettrush thanks for the encouraging words hehe,0,negative,0.9967051288438832,0.9937552213668824,0.9969005584716796
+65466,dejam well gotdamn girl i dont know what else i m sleepy again grrr,1,positive,0.0808655270106804,0.0396651402115821,0.071981631219387
+65497,kcortel tinaaa be cool my sistah haha,0,negative,0.9350650775215152,0.9726410508155824,0.9873506426811218
+65520,aaaaaand it s raining,1,positive,0.057950889664579,0.0683096125721931,0.0643000528216362
+65568,badgerbiscuit errrrrrrrr thanks and actually its now ha,0,negative,0.9647292920097388,0.936400830745697,0.9086179733276368
+65858,all this twilight hating needs to stop asap,1,positive,0.0575437842218735,0.0733866542577743,0.0309968329966068
+66178,crisangwich i have been twice i luv nyc now i want go back a rd time cuz i miss it amp cuz they opened up the crown on the statue,1,positive,0.0563595719455963,0.0988451540470123,0.0917069688439369
+66179,renevester aw why didn t you bring me,1,positive,0.0884122000139425,0.0327155292034149,0.0385746993124485
+66441,following is a mutual thing you know,0,negative,0.924588661581058,0.9735540747642516,0.9923490285873412
+66564,is wondering if i ll get my blackberry working with emails today i had no luck yesterday,1,positive,0.0398132232829559,0.0435939989984035,0.0056859063915908
+66837,lol oh well this is pretty cool anyways,0,negative,0.9337917594325196,0.9136269092559814,0.9002670049667358
+66912,thelostswede well i would but it s so damn stuffy and hot here,1,positive,0.0845572083777123,0.0420857369899749,0.0452259071171283
+66937,webireland i just switched over to tears so many tears go away crying child,1,positive,0.0174231746535054,0.0278567150235176,0.0268101934343576
+67025,my arms are so sore from yesterday s weight class that i can barely lift my phone i love being sore like that it s like poking a bruise,1,positive,0.0851558757876453,0.0134215084835886,0.0798537284135818
+67052,behb definately thanks ben love you,0,negative,0.986215278512478,0.995570957660675,0.9822876453399658
+67131,practise was mental i fell over aha and have now got such bad neck ache its all work it though,1,positive,0.0162961380445533,0.0244879573583602,0.0974762812256813
+67360,deftonesfreek be nice,0,negative,0.9080587007907432,0.9154004454612732,0.9668514132499696
+67439,i got to cut meat at work even ran the saw and i still have all my fingers,1,positive,0.079328947505219,0.0463519692420959,0.0230652261525392
+67568,days till lvatt i can t wait well in america that is,0,negative,0.9076852828329728,0.9391162395477296,0.9610614776611328
+67585,heatherberg haha seriously blake and the drag queen epic btw lt,0,negative,0.9263769290441992,0.9350727796554564,0.9917002320289612
+67597,getting completely destroyed last night was not a good life choice my head kills off to work until and then philly,1,positive,0.0399449212745113,0.0465447902679443,0.0592646710574626
+67678,alisonmacleod no puppy person followes me how sad,1,positive,0.0023262493055891,0.009696427732706,0.0079533895477652
+67996,haven t got another exam until thursdayyyy,1,positive,0.0746724222248967,0.0481556206941604,0.0588847026228904
+68114,itï ½s a day i m glad i survived http bit ly dl wf,0,negative,0.9620051806575852,0.992831826210022,0.9507778882980348
+68497,theres all summer songs on the radio makes me wanna partay but i has to sutdy what a bummer lame l just might be paranoid l,1,positive,0.0616084536368685,0.0801603570580482,0.0731647163629531
+68525,ksmcnally sore,1,positive,0.0129772958160134,0.05897943302989,0.0139826126396656
+68815,musicishealthy poor you in the morning there were a few guys ringing at my door who wanted to read in the bible o o i said i m not,1,positive,0.0802576839969163,0.0797915682196617,0.0647717043757438
+68866,been up for an hour baby is kicking me ouch let s try to go to sleep this phone is lil better but no iphone,1,positive,0.0213509523294179,0.0178702343255281,0.0120537793263793
+69246,pritchardswyd i love tenby,0,negative,0.9959461493427298,0.919958233833313,0.9778411984443665
+69373,miley your so cool i will meet you,0,negative,0.953521680860738,0.99142986536026,0.976445734500885
+69505,just got back from download i am sun burned and it hurts,1,positive,0.030861567497076,0.0062258224934339,0.0049725966528058
+69806,i am tired of studying one week left so pumped for the asp tomorrow night endings are so sad,1,positive,0.0425756397302848,0.0086220819503068,0.0038468718994408
+69973,wants to go back to the circussss,1,positive,0.0602157652727321,0.0818396881222724,0.0305020529776811
+69995,djmoflava ok then i do aw but that makes me sad a lil bit,1,positive,0.0228025252746683,0.0193477496504783,0.0485410839319229
+70009,billfanning bill likewise it was a pleasure next time we should spend more time talking ims,0,negative,0.9178122311288542,0.9529331922531128,0.9890764951705932
+70062,hello gang today is going to be a fun day a day with the brats maybe seeing granny going to a union vote and maybe the dentist yay,0,negative,0.9523870272908002,0.9298245310783386,0.9559402465820312
+70144,wee finally mkkpag mcdo din ako hahaha shem after one month,0,negative,0.9155266033995244,0.9671534299850464,0.9473810195922852
+70250,talking to an old friend on facebook i miss her so much i thought i will never get a chance to talk to her again ahhh,1,positive,0.0753753790701799,0.0710459873080253,0.0768914818763732
+70703,feels very sad that she missed a highly entertaining conversation spanning many a scandalous thing i like,1,positive,0.0777615687734022,0.0615345314145088,0.0088816750794649
+71221,belladawna damn i miss the free vip parking this will be the first i ve had to pay to park i guess i m due,1,positive,0.0286424901451922,0.0503304041922092,0.0200618021190166
+71280,ryentzer im afraid we missed out on a lot back then,1,positive,0.0383332681231011,0.0596798881888389,0.0531079024076461
+71292,pauljchambers http twitpic com zxp int lookin good,0,negative,0.906245216910714,0.9824258089065552,0.9958011507987976
+71648,way too full a chinese restaurant has screwed me over once again,1,positive,0.0604616694109559,0.0228040497750043,0.0109234554693102
+71659,modcloth in love with that gingham dress on the website wish my size wasnt sold out,1,positive,0.0157735349726965,0.0841170102357864,0.055208683013916
+71934,daybreak wasn t beckett in form the other night when my tigers couldn t hit themselves out of a wet paper bag,1,positive,0.0644565748066354,0.0735277980566024,0.0584532395005226
+71940,i m tiiiiired i ma go to bed going great america tomorrow hella excited sucks that hella people are not going though sigh,1,positive,0.0663407219821898,0.0982310846447944,0.0904940739274025
+72747,loved sd but hating the recovery,1,positive,0.0711868113691874,0.0128763485699892,0.0191240366548299
+72851,it s snowing but not enough to make a snow ball,1,positive,0.0978855571698584,0.0380596369504928,0.0121471704915165
+72906,ratherbebiking ouch sorry about that if i had the keys i would have moved it right away,1,positive,0.0733799906402483,0.0943835526704788,0.0268612019717693
+72917,woke up bored smelly,1,positive,0.0911880480843209,0.0595537908375263,0.0451837554574012
+72945,had a good time the boat house english bay now do some stuff for sec,0,negative,0.9408304934724616,0.9539814591407776,0.9679296612739564
+72973,georgewezsley good morning i m having church praise home this morning,0,negative,0.9550889055163446,0.9870259165763856,0.9755069613456726
+73101,im sick fml but good news im not in school so basically my summer has just started but im sick fuck,1,positive,0.0151508033994406,0.0213997662067413,0.0287615898996591
+73301,weekend calling for rain but i m still going clubbin with the girlfriend once she gets off work tonight not on my parade damn it,1,positive,0.0553826758003403,0.0652894973754882,0.0782893151044845
+73442,thegame why doesn t that surprise me now i really want to read a maureen johnson book but i don t have time,1,positive,0.066197076364819,0.0439601764082908,0.0167854912579059
+74061,hanabobana haha sweet sounds fun i ve never quot climbed quot before only rappelled maybe i ll try sometime soon in boulder,0,negative,0.9459991123675776,0.945432424545288,0.9328213930130004
+74147,good morning twitterland thursday almost weekend ah congratulations usa,0,negative,0.9598987471151104,0.997269332408905,0.9933071732521056
+74160,emitinpink have pity on a poor girl,1,positive,0.0026069891358503,0.0381403192877769,0.0138219613581895
+74363,school tomz really cba to go sooo tired,1,positive,0.0461592172419748,0.0336812362074852,0.0206459313631057
+74591,comcastbill i tried you re not following me,1,positive,0.0751101313024012,0.0361717902123928,0.0129204737022519
+74723,ludajuice lol please follow a sista,0,negative,0.930160066694218,0.9644978046417236,0.9155072569847108
+74791,last night bad guys tried to enter in my garden i was alone and i really got scared now i feel really stupid not funny,1,positive,0.0024532677027372,0.0117354495450854,0.0177463125437498
+75079,rachelbryson any time you have one of those you should call and run it by someone first love u,0,negative,0.9296310037343782,0.9281291961669922,0.977153778076172
+75115,ahhh angels give me something to smile about,0,negative,0.9251287851760152,0.9396847486495972,0.959799826145172
+75136,hrs of sleep not cool back to bed my bed,1,positive,0.0317037344000081,0.0689567103981971,0.0153653426095843
+75530,need so much foods,1,positive,0.0971434007855182,0.0578891597688198,0.0212670154869556
+75570,misstiffytaylor try having your best writing five years behind you heh it happens,0,negative,0.909844066926079,0.9606130123138428,0.9792749285697936
+75587,ellasaysshi great,0,negative,0.9886423268292982,0.9334672093391418,0.9846641421318054
+75592,stuck at the hell cottage until three would rather be working on my anne frank or humanities paper,1,positive,0.0517668047773408,0.0551969856023788,0.087174504995346
+75619,eurgh someone help me with this im still confused,1,positive,0.0540664311843126,0.0028608359862118,0.0041259350255131
+75627,back at work xander and amy are doing great jakhob loves being a big brother looking forward to our roadtrip later this year rockets,0,negative,0.9442446754519216,0.9122112393379213,0.9366336464881896
+75985,http twitpic com guvp my poor exhausted donald duck drawing,1,positive,0.0763181572019765,0.0491656325757503,0.0419305227696895
+76035,paulhuse ouch,1,positive,0.0153621293027048,0.0553660243749618,0.0124797001481056
+76442,is just a little bit happy,0,negative,0.9453055001397354,0.9786922335624696,0.996434211730957
+76791,i need a job i wanna be an actress,1,positive,0.0905443568172726,0.0965465605258941,0.0725052580237388
+76907,i wanna go home miss my daddy and my mami lol,1,positive,0.0227092650476054,0.0759588107466697,0.0205277875065803
+77015,going to be late for school probably not coming the rest of the week if i can skip it goodbye ms korchzyk i ll always hate you,1,positive,0.0291624580925979,0.0821574032306671,0.082253947854042
+77510,urgh wish i would stop getting migraines already ï ½ï ½ looks like its a duvet day today,1,positive,0.0163497500624687,0.0102540990337729,0.0481367707252502
+77543,ok last hardrock but when u get hurt bec u cannot get to the only bathroom bec security is not allowed to clear a path fail,1,positive,0.0081157826969097,0.0469515919685363,0.0432040318846702
+77699,horristic hori i was scared that you got that terrible bug take careeee,1,positive,0.0880645916677115,0.0837216526269912,0.0627317652106285
+77711,im going to bed am hannah montana movie tomarrow cant wait im going o cy i knw it night ight till we tweet again xx,0,negative,0.919421511210053,0.953022301197052,0.9043974876403807
+77996,nickuhlaka i m sad that your are not going with us,1,positive,0.0080668820662327,0.007261574268341,0.0030994152184575
+78126,lunchtime i dont think i can revise anymore,1,positive,0.0377889730138109,0.0849003568291664,0.0644176602363586
+78127,man i wish youtube would stop this site maintenance i need to make my debut,1,positive,0.0823359758460502,0.0665011703968048,0.0575462244451046
+78182,i hate laundryy oh well,1,positive,0.0179146671462754,0.0417300872504711,0.0271434355527162
+78426,fuckk i took benadryls and it isnt making me fkn drowssyy ahh wtf seriously i need sleeping pills or some shit graduating thursdaaay,1,positive,0.0205325190005227,0.0347411409020423,0.056966383010149
+78507,allybritches travvybear jokes are your fave,0,negative,0.9210346782876966,0.98285573720932,0.986151397228241
+78552,my boyfrand derkahh just scratched all my back itchyz,1,positive,0.0420755411977332,0.025581581518054,0.0077255340293049
+78706,why can t women put on mascara with their mouth closed,1,positive,0.0353384624018865,0.0029908958822488,0.0143370311707258
+79104,jooeyjunior nope but i have chinese friends studying in australia no link though,1,positive,0.0553531807174754,0.0830218717455864,0.0482263453304767
+79140,sick show headaches like gone,1,positive,0.0021620621002134,0.0082996562123298,0.0115303890779614
+79459,scissormonkay fandom sure loves its incest underaged incest gets extra points o people,0,negative,0.9512031959557008,0.9503127336502076,0.9862046241760254
+79629,just realized the last fm servers were broke and not my scrobbling program,1,positive,0.0304826669529226,0.0326259657740592,0.0160291455686092
+79651,i m missing the killerbeejays of still haven t written on our scrapbook i should come back for that,1,positive,0.0562086621749611,0.0509632863104343,0.082475371658802
+79721,bedtime dang i gotta pee but don t wanna get up,1,positive,0.0146956017217886,0.0378189161419868,0.0265818275511264
+79793,i m wearing my sweatshirt quot i love mcfly quot this make me happy he is so soft and comfortable,0,negative,0.9699903832398582,0.9921019673347472,0.9963500499725342
+80198,ticklemejoey ohhhh how are you good luck in south america love yaaa,0,negative,0.9557900189648288,0.9950227737426758,0.9858003854751588
+80249,i hate watching scary movies wish i was cuddling ungrounded friday let s party,1,positive,0.0361193057700964,0.0410747975111007,0.062160026282072
+80531,good morning now time to be productive on my day off,0,negative,0.921468197653328,0.9722580909729004,0.9773923754692078
+81115,jonknightswife your nice,0,negative,0.9974503137766544,0.9404081106185912,0.9939613342285156
+81229,jordanknight i am way sad i didn t win the trip i guess i will just have to wait until you come to va to meet you june baby,1,positive,0.0443112084538523,0.0811100378632545,0.0150147471576929
+81233,kbk that s no fun,1,positive,0.0356170768856617,0.0257424414157867,0.0080308131873607
+81368,i have a feeling that i wont be disappointed with paramore s new album too bad i have to wait until sept dx,1,positive,0.0097458078474799,0.007287380285561,0.012431651353836
+81523,it s today sadly i can t fall back to sleep now haha,1,positive,0.0600929125622849,0.0562526062130928,0.0770302340388298
+81880,headache my friends got a car accident hope they can be better tomorrow love u girls,1,positive,0.0657633351264782,0.0340845584869384,0.0187790691852569
+81883,just woke up pm but i m sick so that sucks,1,positive,0.0202253107513331,0.0068833078257739,0.0040307431481778
+82058,unbeliever i know it is really sad and tom_disabledvet yes militarymon,1,positive,0.0277998625059361,0.0293853729963302,0.0423641912639141
+82263,soo bored that it s not funny i should be studying mlk,1,positive,0.0867954095375542,0.0499099195003509,0.0892956405878067
+82452,wxchase ahh thx for the reminder,0,negative,0.9674996026393092,0.9919034838676452,0.9839400053024292
+82558,queenofdazzle yes i will hahahahahaha,0,negative,0.944598028608837,0.9857176542282104,0.9829710125923156
+82612,ayeyackie damn i wish shit i want him,1,positive,0.0030313044015647,0.0227761473506689,0.0674852132797241
+82916,this is the song for this teusday sweeeeeet hope yur okay x x â http blip fm fl,0,negative,0.928799259353297,0.9884900450706482,0.989790976047516
+82934,just finished dying my hair now i have to wait minutes ugh its like am and i have to wake up at freaking to shower and,1,positive,0.0418690276181043,0.074294127523899,0.0321614481508731
+83093,the_oc i was looking for your breakfast show page and failed miserably where is it,1,positive,0.0359020093088541,0.0381927229464054,0.0101108448579907
+83187,wishes nicole_innes was on miss her man you better have texts girrrl,1,positive,0.0398878444207776,0.0294805336743593,0.0850230529904365
+83337,johncleese i want to create new choco biscuits named quot choc chok quot and i will give one to u if u show me ur cock just kidding,0,negative,0.9052533025852328,0.905492663383484,0.9523086547851562
+83471,shower done,0,negative,0.9372364361775009,0.9740602970123292,0.967990219593048
+83540,when your all alone i hope you truly know how bad i wanna be there,1,positive,0.0368994820695729,0.0672114640474319,0.0321614481508731
+83640,donniewahlberg i freakin miss you guys i want to go to every concert and i cant fresno luvs you,1,positive,0.0395033377774216,0.0066795060411095,0.0270919036120176
+83730,thinks your a sad sad boy lmfao,1,positive,0.0118863638147775,0.0175871793180704,0.0466814786195755
+84073,twitter s bad very bad for you leaving now,1,positive,0.0381407290685983,0.0712807327508926,0.0674852132797241
+84110,up is one of the best movies ever lt i just loved it way too much,0,negative,0.911239072356101,0.961206555366516,0.979195475578308
+84192,finally met best friend s fiance,0,negative,0.9515510442660332,0.9732219576835632,0.9929472208023072
+84318,dear chad i dont want to move anymore please finish,1,positive,0.0597554863020201,0.0674497634172439,0.0243070181459188
+84721,tomvb nice of you to say hello in steam chat you bastard,0,negative,0.951627331555134,0.9524644613265992,0.9368072748184204
+85213,msv lol loooooove that episode love them all actually,0,negative,0.9488336729396096,0.9956914782524108,0.9938190579414368
+85415,ladygagafan sorry i havent been on in sooo long i love you and i m sorry hope you forgive me,1,positive,0.034006604310636,0.0830755606293678,0.0323137827217578
+85744,on the phone with my main squeeze lt singing juno songs justinlane,0,negative,0.949239643897998,0.9820427298545836,0.9936240911483764
+86339,shipping for wine woot is now,0,negative,0.9240549514768204,0.9704360961914062,0.974821150302887
+86362,bad headache listening to reik,1,positive,0.0422829609171698,0.0557593628764152,0.0247745532542467
+86377,im sick im going to bed now,1,positive,0.0860446534480005,0.0880827829241752,0.0198137369006872
+86463,coffee time in virginia rain stopped dog doesn t want to go outside in the wet grass what kind of a german shepherd did we rescue,1,positive,0.0826432696879392,0.0459101051092147,0.0843417942523956
+86608,he knows i miss him more,1,positive,0.0624717663938744,0.0590612664818763,0.0580781437456607
+86749,poynterperve yea a want to but ma mum doesnt know lol and i would love to have met them but i didnt i was so sad,1,positive,0.0037266455343928,0.0062380572780966,0.0340682715177536
+86837,turns out they are closed no game,1,positive,0.0338061034733923,0.0182000901550054,0.0448479056358337
+87106,flyguytray ok thanks anyway,0,negative,0.9382856378198662,0.9420286417007446,0.9588471055030824
+87171,kerrylouisexxx that doesn t work for me apparently my body repels it so i ve just got to put up and shut up xxx i think its gone now,1,positive,0.0396612808249668,0.0933615863323211,0.029479406774044
+87269,i played singstar so much my throat hurts,1,positive,0.0379837923151341,0.0076844543218612,0.0078007578849792
+87407,alisap_ aww ok sniff sniff will miss u their,1,positive,0.0031907950431747,0.0195631645619869,0.0375027395784854
+87411,broodman now i don t feel like i ll be missing out entirely,1,positive,0.0269094360207731,0.0415663048624992,0.0283283125609159
+87501,the vog is upsetting my eyes hopefully it blows over in the next few days,1,positive,0.0611466708670465,0.0331156849861145,0.0266071092337369
+87802,jamieneish thankyou,0,negative,0.9846501922070292,0.98503440618515,0.9947186708450316
+87875,oh dear reneemyrenee letters or less nospacebar saturday isn t til saturday,1,positive,0.0951717608417245,0.0205716434866189,0.0174424834549427
+87911,lesson learnt i look like a rock star from kiss haha,0,negative,0.9261533801005628,0.948083519935608,0.9857729077339172
+88094,vivanicole well i want it in my bed right now but we cant get everything we want now can we,1,positive,0.065704806726823,0.0984665304422378,0.0595921911299228
+88280,thegoodcount haha yeah i try to forget that i nearly did i am good living the london life,0,negative,0.901226067867466,0.911384105682373,0.9261703491210938
+88365,i m so bored stupid tv won t turn on reading fanfiction right now,1,positive,0.0331103985818294,0.0112817799672484,0.0295633450150489
+89040,ah i totally miss my roomies laura_cable and lindsayalerdson as well,1,positive,0.036313992806666,0.065834566950798,0.0188331305980682
+89196,is desperately trying to get out of town i can t get to lubbock fast enough,1,positive,0.0607086248069446,0.0569271259009838,0.010091315023601
+89481,bye bye cyberspace gotta go need to be up early tomorrow where art thou people i miss you,1,positive,0.0124892491520438,0.0755441337823867,0.0838153660297393
+89515,dam it it didnt work gay shit dam it,1,positive,0.0220684409491153,0.0297433640807867,0.019179068505764
+89635,twitter is going to be down friday pm o i was pretty upset for like a nd but then i couldnt belive how upset i got and revcovered,1,positive,0.0108262728619379,0.0209403987973928,0.0635404512286186
+89725,tommcfly life is that ironic have you heard about the song quot ironic quot haha can i just ask if you re getting my tweets,0,negative,0.9583631177529852,0.970207691192627,0.982790231704712
+89975,uchimanelaflare thanks for sharing your lasagna with me you re so nice,0,negative,0.9819517119170516,0.9911862015724182,0.9950273633003236
+90064,glitzyorbit thought i was nice did followfriday and complement on how he said good luck a lot and follow his names and links,0,negative,0.9565269173759808,0.931990385055542,0.986336886882782
+90081,talk donboy damn i dont even get a fuk off,1,positive,0.0222424527624977,0.0567800663411617,0.0172759070992469
+90152,carmelant i just watched glee online you know that new show anyways please go to the party,0,negative,0.909861309456436,0.9446530342102052,0.9260365962982178
+90331,i m annoyed,1,positive,0.0700897430221911,0.0190339814871549,0.0053640566766262
+90397,gotta work today,1,positive,0.0578160254928966,0.0573906823992729,0.0087282666936516
+90681,sadly had to change the prizes sorry http tinyurl com kwc f still conquests isn t bad,1,positive,0.0012416917280532,0.0139525337144732,0.0802132487297058
+90780,htownssupasexxi home alone so i don t think i was that bad tonight but i wish i was,1,positive,0.0135443033884351,0.0661674737930297,0.0593191459774971
+90887,cherylktardif oh dear,1,positive,0.099058438848397,0.0834099799394607,0.075721375644207
+91036,my room now smells of sick and i have an awful headache day in sun will fix that,1,positive,0.038923430685077,0.0190794318914413,0.0229773707687854
+91090,is feeling rough as hell two nights on the lash and more to go damn need a new liver,1,positive,0.0475605808811625,0.015073824673891,0.0129454070702195
+91456,official_leon i had tickets to see you on tour was gutted when they canceled it even though i have seen you times before x,1,positive,0.0352952331827314,0.0559401884675025,0.0092680128291249
+91515,mie yeah you do make a very good point,0,negative,0.9101301469433724,0.9799736738204956,0.9926542043685912
+91526,vaudesir man i already gave poor sammydee phony grief about that in my log for that cache you re brutal,1,positive,0.068648842071086,0.0233620163053274,0.0904137268662452
+91555,jonathanrknight jonathan don t be upset you look beautiful when u smile,0,negative,0.9536670300714242,0.990898847579956,0.961207389831543
+91771,tsarnick i know i saw that i am glad she is ok thank god,0,negative,0.911682170037086,0.9576114416122437,0.925499677658081
+91916,mmm i am indeed a twit,0,negative,0.9504510808434884,0.9858733415603638,0.9761745929718018
+92406,labetenoir did you hear i walked from the castle in ze rain and dropped my cell phone in a puddle but shame they gave me coffee,1,positive,0.0497059221998536,0.0510777570307254,0.0467684753239154
+92832,how come no one blog abt my bday idiot,1,positive,0.0551290318725839,0.0703785419464111,0.055463932454586
+92921,the menfolk have work to do tonight replacing the washing machine i m only qualified to drive it they have to move it,1,positive,0.0622047562497167,0.0431166067719459,0.070816196501255
+93017,is about to do his hour workout at the gym gotta love it whoo hoo,0,negative,0.9648746857269992,0.9860178232192992,0.9904590845108032
+93185,boreddd hopeing my boss doesn t kill me cause i had to switch my schedule,1,positive,0.04820130817201,0.0219730846583843,0.0391216427087783
+93263,just saw a yellow truck omg but the back was horrible,1,positive,0.0606176235376921,0.0156121058389544,0.0308797173202037
+93376,raiseyourglass thanks,0,negative,0.9988421655281884,0.9771797060966492,0.9903476238250732
+93377,jenny_araujo hmm thanks a lot,0,negative,0.912118456104507,0.9555384516716005,0.9494823217391968
+93383,lauramaniscalco i ll send you the youtube link lt,0,negative,0.9051102237666327,0.9619182348251344,0.9897712469100952
+93452,still stressed out wanna rest,1,positive,0.0219043902354054,0.0087822210043668,0.0358469262719154
+93754,i hate icecream,1,positive,0.0502855843630784,0.0432433784008026,0.0087451823055744
+94157,according to eu law i should be able to get my xbox replaced at argos due to the year replace or repair warranty,1,positive,0.05105467355812,0.0116512645035982,0.0444729141891002
+94237,iphone gs iphone mine just got a tracking number and has left from shenzhen cn,1,positive,0.0596630587229116,0.0317836254835128,0.0309968329966068
+94354,i ll take a nap after i watch nana,0,negative,0.9087660277404684,0.926527738571167,0.9857455492019652
+94606,heroheo you mean your tablet d that s awesome,0,negative,0.9511196331051774,0.9342444539070128,0.9931495785713196
+94881,is sad its my moms birthday and shes home sick feel bettter mommy i love u,1,positive,0.0252718842952748,0.0160435792058706,0.0131719503551721
+94954,foomanizer i disagree with the judges i thoroughly enjoyed the routine and jason is fabulous lol biased opinion perhaps sytycd,0,negative,0.9778234977686558,0.9701060652732848,0.9368072748184204
+94968,omg i sooo forgot to tweet,1,positive,0.0658029133775682,0.0185271706432104,0.0272467732429504
+94977,acadia why do they have to limit it so much fight teases,1,positive,0.0512868153301062,0.0588379353284835,0.0981657430529594
+95122,acdc best rock n roll group of the world rock n roll train love it bouhou pkoi je suis pas allã les voir au vã lo,0,negative,0.9488204354027718,0.9158520698547364,0.9813822507858276
+95410,mtv movie awards zac efron looks scrubby as a mofo,0,negative,0.9153457188736523,0.980170965194702,0.9601374864578248
+95426,casmonaco you can still stay if you want to,0,negative,0.9425190300102212,0.9007869958877563,0.9286680221557616
+95651,i wish i could talk to demi lavato,1,positive,0.0589740750684408,0.0824429169297218,0.0211251936852931
+95673,wonders why is she up at am amp has been for min already walking around the flat aimlessly wondering what to do,1,positive,0.0640986388993541,0.0416785925626754,0.0889784842729568
+96394,why are you mad i miss you too baby,1,positive,0.0297890869423245,0.0214833989739418,0.0235318802297115
+96585,oh only days for studying programming that s not good i wish i could be strong,1,positive,0.0235599361163452,0.0393385477364063,0.0327749848365783
+96696,shawneda thanks shawneda for making me sound so cool amp sweet lol followfriday i think i m ice cold at times too,0,negative,0.97749617620399,0.9276556372642516,0.9307735562324524
+96713,needs food i m starving,1,positive,0.0473006558961325,0.0481877699494361,0.053009770810604
+96880,equineinternet can t work in tank tops won t work w o glove but have to work not seein the answer here,1,positive,0.0180743091146414,0.0386640056967735,0.0133508499711751
+96965,poor hubby has to deal with my bright pink luggage but at least i know which ones are mine had to sit on it to get it zipped though o,1,positive,0.0918714721644215,0.0320890322327613,0.0482263453304767
+97191,evesophie i cant wait to see the videoooooz x,0,negative,0.9456870726909152,0.9480010271072388,0.9890130758285522
+97347,shockingly i have never broken a bone before in my life but i am gonna shut up now because i don t wanna jinx it,1,positive,0.0492225520854477,0.0240219011902809,0.0381424278020858
+97427,just saw that telstar lost against omniworld guess they really don t give a fuck about those regular games anymore,1,positive,0.081333271470423,0.0700181052088737,0.0086777172982692
+97670,went to a fort got shouted at for going there attempting to revise politics sadly failing,1,positive,0.0148499426545143,0.0105526996776461,0.0071352520026266
+97717,just helped in cooking,0,negative,0.9470458905170148,0.9298878908157348,0.9846346974372864
+97829,thanks world go burn emo g night go fuck each other with your jb love,0,negative,0.9380318161506914,0.903756022453308,0.967100977897644
+97929,allearsdeb i want to stay at the treehouse villas soooo bad,1,positive,0.0472238692509204,0.0555596947669982,0.0387198328971862
+98069,cjlambert sorry i am very slow,1,positive,0.0778160287030424,0.0735600143671035,0.0930168032646179
+98118,alderina banged deh i ve tried a double shot and a triple shot within a day and my whole body shaking badly,1,positive,0.0410668444881535,0.0202083718031644,0.0206261947751045
+98207,just wat i wanted greygoose,1,positive,0.0940848712945901,0.0490582063794136,0.0784303620457649
+98255,lkenner nickyduvyrda yourfav_redhead great suggestions i m going to sleep lol,0,negative,0.9709571853509016,0.945918619632721,0.977585792541504
+98304,misshilarious aww maaan i feel so stupid xd you know what i hate miley cyrus have you seen her last message,1,positive,0.0759240803578463,0.0732714161276817,0.0449316427111625
+98417,reallylori they re supposed to have limited walk up seats available at the window for before each show i don t wanna go alone,1,positive,0.0264755029201289,0.033861719071865,0.0295073613524436
+98551,kellbell quot listening to the offspring self esteem always makes me smile quot it s skipping http blip fm c x,0,negative,0.966811833108272,0.9275994896888732,0.913135826587677
+98565,motchick get thee home quick smart,0,negative,0.930314141260767,0.9649962186813354,0.9193534255027772
+98656,jon amp kate my time and their marriage ending i dont know how i can watch this disaster but i am fasinated,1,positive,0.0266435065520676,0.0598175823688507,0.0768914818763732
+98694,coffee coffee mmm clouds have taken over my pool day plans perhaps a hike in chautauqua instead happy saturday everybody,0,negative,0.900996704091298,0.9345744848251344,0.986623466014862
+98722,dang who knew adt alarms were so loud this client of my is not having a good monday,1,positive,0.0869183678525147,0.011121243238449,0.0038170497864484
+98745,its starting to rain,1,positive,0.0606450127906015,0.0419160351157188,0.0092500960454344
+98764,its_me_manny i really sorry mr spanish i had to went to drama rehearsal so i didn t have time to tweet im sorry,1,positive,0.0102623182748961,0.0213113501667976,0.0122412759810686
+99139,i need to stop thinking so god damn much,1,positive,0.0967482385836624,0.0875391364097595,0.0316486842930316
+99213,joetteharkins i like the nj dump i m gonna miss it,1,positive,0.0255755741866782,0.0440133661031723,0.0237120687961578
+99281,fayefoucault will do i cant wait to see it i bet i know who it is he is a sneak,0,negative,0.9559935503900414,0.9416210055351256,0.9707432389259338
+99539,just woke up haven t woken up this late in awhile i miss my sleep,1,positive,0.028497359938164,0.0274918116629123,0.0201580189168453
+99663,broke down and got the skittles i wanted they really were not that good but hopefully the craving will be gone now,1,positive,0.0471166679380803,0.0263697281479835,0.0715263113379478
+99873,watching on tv there s so hot outside and my legs hurt i ve just walk too much for one day i guess,1,positive,0.0900222901317355,0.0820439383387565,0.0250115990638732
+100147,danielcasciato those poor surgeons only make per year in truth malp insurance is out of control,1,positive,0.0445698945944092,0.0822629258036613,0.0889784842729568
+100273,diet going so so god i wish i could afford surgery,1,positive,0.0244061876974383,0.0148189673200249,0.0092859650030732
+100342,angie i deed hon yes i am credited i am very excited and i meese you,0,negative,0.9591476468366988,0.974707305431366,0.9921992421150208
+100519,up is such a cute movie really sad in some parts but pixar ceases to fail at putting out bad movies,1,positive,0.0749531837694931,0.0767649710178375,0.076132483780384
+100649,oh school why do you pain me so much junior itis kills more days until senior year,1,positive,0.0990376117311968,0.0254550743848085,0.0506583824753761
+100683,dont know about it but tryin something different i know what didnt work in the past im shocked people are following me,1,positive,0.0605677670993507,0.0785651057958602,0.0656048282980918
+100706,peterpur â the dog ate my homeworkâ,1,positive,0.0793029052870248,0.0625686720013618,0.060975182801485
+100726,cheryltiu yup slowly recovering it sucks that i can t eat the stuff i m craving right now my gums can t take it how was your trip,1,positive,0.0426112527935026,0.0579171627759933,0.0359483249485492
+100779,stephgorsky i know on a different note have a blast tonight â you must be so pumped,0,negative,0.9431146655971936,0.9210142493247986,0.9632996320724488
+100934,back in the usa korea was outstanding wish i could have stayed much longer but duty calls,1,positive,0.0343141621779186,0.0896111130714416,0.0336212180554866
+101502,mylapa please get your toes a little wet for me i m stuck in a dreary office all day,1,positive,0.092212900859292,0.0434712283313274,0.0063389213755726
+101744,realaudreykitch drink as many fluids as you possibly can and keep your whole body covered with blankets,0,negative,0.9083400420460216,0.9772608876228333,0.936575710773468
+102329,i m need to to my homework but i m hate it just more weeks,1,positive,0.0691722842955039,0.0362064428627491,0.0325897447764873
+102456,i ve shredded the whole afternoon amp night i m tired plus i hate writing lab reports specially conclusions ew i have a lab test morrow,1,positive,0.0480304580351906,0.0372277610003948,0.022586042061448
+102780,deurell so unfair all the rest of us has to wait,1,positive,0.0087954833204845,0.0148121528327465,0.0157239902764558
+102925,seomoz is rank tracker still due to go back online today i need my stats,1,positive,0.0747909611701336,0.0480463132262229,0.0915444046258926
+103032,i missed a crazy day at work today,1,positive,0.0652323718113701,0.0241683479398489,0.016215031966567
+103076,multiplyraquel i d love a pa unfortunatly i can t afford a pa i can t even afford to go on holiday,1,positive,0.0252421652588592,0.016971493139863,0.0104890912771224
+103125,divinayu its also someone elses fault his fantasy baseball team sucks,1,positive,0.0971289379528445,0.0698329955339431,0.0333368219435215
+103468,camping ought to do your back a lot of good,0,negative,0.9150913353850796,0.9857507944107056,0.980967342853546
+103631,the train is gloriously empty a pod of four seats all to myself wish i had more crap to spread out,1,positive,0.0155595371170897,0.0173668414354324,0.0847954079508781
+103742,anime ooc that s an awesome good night laughs and i m down to followers again maybe tomorrow night baby xoxo,0,negative,0.9683652004829812,0.9561780095100404,0.9535785913467408
+103757,can t get in bed yet since ty is still messing with the pc downside of being married need husband to go to sleep,1,positive,0.0807143229122976,0.0347206816077232,0.0262553002685308
+104142,mugzy i m working then gonna chill and watch my new movie need a relaxing movie,0,negative,0.9198457138567498,0.9344189763069152,0.9424007534980774
+104180,feels really sad and empty im not emomo idk why sana tomorrow na for me to laugh na and smile http plurk com p a b,1,positive,0.0371709586656347,0.0293516833335161,0.0882686078548431
+104371,saints currently smashing bombers such a good team they are can t wait for cats v saints better be on free to air,0,negative,0.9399188541514576,0.977202832698822,0.9696707129478456
+104404,oldrainbow rlly i m so happy for you there is your home i m so proud of you gurl i wish to travel with you,0,negative,0.9662048399530476,0.9532539248466492,0.9546896815299988
+104555,dramaticmisty that s great news have just found beautiful flats but prob too bloody expensive want to cry,1,positive,0.0435314330298981,0.0213887654244899,0.0276902578771114
+104605,i like this intel http bit ly kqgnc i want to be as cool as the usb guy sadly i think it will never happen,1,positive,0.0838258196247979,0.0368554554879665,0.0062291570939123
+104661,i missed opc,1,positive,0.0015728803963992,0.0543642304837703,0.0131465857848525
+104837,aspgamelive i miss nick swisher as well and follow him i happy for him but want him to come home to oakland sniff sniff,1,positive,0.0794238972942681,0.0083657801151275,0.0426025427877903
+105312,chazzy everybody s been there and knows how bad it can hurt nobody wants to see a buddy in pain,1,positive,0.007964535870965,0.0112960431724786,0.0339719951152801
+105633,littledotty i didn t even realise sheppey had any tearooms i only ever go to tesco s and i haven t been to the other coastal towns,1,positive,0.0613049276938146,0.0600933507084846,0.0944268777966499
+105976,finally get some stuff done at four in the morning,0,negative,0.9134379613412636,0.9294890761375428,0.9622496962547302
+105977,irvingreid xn n h net failed in tweetdeck based on amazon air too unicode still isn t here,1,positive,0.0316888573388894,0.0094602992758154,0.0097838751971721
+106053,onlymandie i got slightly baked too and i was wearing sun block urgh the kitchen is midly gross to sleepy to deal with it,1,positive,0.0778199403757578,0.0880566760897636,0.0998206585645675
+106127,you always pick the best times,0,negative,0.911351516557228,0.9549245238304138,0.9799765348434448
+106277,ericmartsolf my cat does the same thing except he wants to be fed amp then decides to throw it up ewww i feel your pain,1,positive,0.0827788418291298,0.0586127303540706,0.0334945321083068
+106479,the only good that can come of this game is penalties with john terry missing and shattering his foot in the process and cashley crying,1,positive,0.0921873223445364,0.0169269535690546,0.0147854080423712
+106514,is waiting for her second set of keys gotta love toyota s smart key system,0,negative,0.9099998162944968,0.9674816727638244,0.9819446802139282
+106535,ive watched toy story teaser and i just cant wait to watch it june,0,negative,0.9254492411384212,0.98222017288208,0.9893680214881896
+106574,jennywittman yes we will watch pick a night for talking mooseheads and will do it busy tonight,0,negative,0.9848457081906676,0.9640069007873536,0.9696707129478456
+106876,nadiaannj it is very sad,1,positive,0.0025257712601625,0.0063549503684043,0.003010198706761
+107017,edwards watching up with py_t well in line for now,0,negative,0.9082286640693106,0.9163867235183716,0.9735190272331238
+107048,i just have to wake up smell the break up fix my heart put on my make up and hes yet another mess i didnt plan,1,positive,0.0957425724195127,0.0236775260418653,0.0116872573271393
+107058,scottishchris i pinched it from monty python sadly i have neither hovercraft nor eels,1,positive,0.0263826992380408,0.0174027886241674,0.0077555365860462
+107241,all around the world you gotta spread the word thanks att for abusing this song â http blip fm gl a,0,negative,0.9762282470181642,0.9806086421012878,0.988447368144989
+107558,bblane lol yes i tripped over the sunset and unfortunately broke my arm,1,positive,0.0367057975807001,0.034569002687931,0.0377502739429473
+107569,happy mothers day i m so hungry and the resturants are all closed damn,1,positive,0.0993653831529264,0.0530134104192256,0.0183872543275356
+107647,not even,1,positive,0.0490910394839397,0.096873827278614,0.0340361557900905
+107689,elonich ouch the cuts don t get much deeper,1,positive,0.06855186686442,0.0763911753892898,0.021906366571784
+107870,just wanna wish my man good luck today he s swimming in the meter relays wish i could be there,1,positive,0.0838043605933516,0.0513433963060379,0.0543993189930915
+108077,no i dont have ur num ne more but do tweet from the phone hard drive crashed on my hun dola laptop no biggie though,1,positive,0.0850789193979488,0.095023974776268,0.060529388487339
+108228,simple plan â perfect gt gt gt i know what its like to try â http blip fm ky,0,negative,0.9260541927452192,0.93854558467865,0.9804874062538148
+108539,alright silver medal in the games no problem,0,negative,0.9235977953534444,0.9327792525291444,0.994998335838318
+108634,chellybelle hi sleepyhead your buddy lentilsoupbetch is now following me,0,negative,0.9376236486285416,0.9670869708061218,0.9832467436790466
+108639,archipotle thanks sammi,0,negative,0.9988421655281884,0.9850280284881592,0.9906600117683412
+108792,apparently it s starwars day today i like this shame i have revision though,1,positive,0.0363483399650865,0.0782855004072189,0.0336529612541198
+109085,ugh senangnya off,1,positive,0.0077604827412089,0.0311372708529233,0.0434468947350978
+109150,crunchyk why the daze are you still not feeling well andrea,1,positive,0.0484798380955173,0.0886563584208488,0.0606961995363235
+109158,found lot s of fellow oztionites this could get addictive,0,negative,0.9091296975024556,0.9051559567451476,0.96428781747818
+109291,successfully jail broke my iphone now tethering,1,positive,0.0294110189128137,0.0284984018653631,0.0650681108236312
+109537,ugh was up till drinking and totally forgot about moms day brunch at fml sorry krs_one ma for asking to slumber party,1,positive,0.0688944846317613,0.0130584519356489,0.0648308843374252
+109676,orchidflower i know how she feels worked till midnight last night due to a day out feeling ill so a bit tired myself,1,positive,0.0341384344855988,0.026282237842679,0.0234422907233238
+109858,ugh drake is ugly someone had to say it sorry still like his music though,1,positive,0.0216619285973873,0.0706214383244514,0.0832919329404831
+109938,just woke up i am sooo tired i wish i was still sleeping,1,positive,0.0696620719853603,0.0293726865202188,0.017797453328967
+110412,tristansmom lol too funny actually when i looked at the pictures side by side it is true,0,negative,0.9559520925177114,0.919790267944336,0.9758315682411194
+110691,byllicrayone aww thanx www angelafrance com lt lt current website what you think about that i will let you know,0,negative,0.9316438183918064,0.9942785501480104,0.996434211730957
+110697,blakeybelle glad your exam went okay,0,negative,0.9428380321673804,0.9355899691581726,0.9901971817016602
+110895,izka http twitpic com r makes gimme hands i wants them or ya know those are awesome,0,negative,0.9492281152057176,0.9346225261688232,0.957912266254425
+110903,fittorrent how are you feeling today besides being starved for food for the past hrs good to see you back tweeting,0,negative,0.9178312723346244,0.9115550518035888,0.9731642603874208
+110946,has tummy ache start contest soon y,1,positive,0.0377098843438281,0.0344962552189827,0.0141996815800666
+111085,sonyasunshine is at my house and its not okay that he hasn t called me all day,1,positive,0.0677332492552618,0.0226853899657726,0.012431651353836
+111195,no mater what i do my dentist always hurts my fillings,1,positive,0.0214885326750929,0.0122416503727436,0.0046455571427941
+111289,joeyfortman joeyfortman she s awesome follow her and check out her journal at http www joeyfortman com,0,negative,0.9732455415321812,0.9935935139656068,0.996299922466278
+111726,iazooooz in luv with this song,0,negative,0.910626046632323,0.9600722193717957,0.991169810295105
+111902,i am sooooo tired now my feet hurt blisters might do it all again moz though x,1,positive,0.026395356621992,0.0828981027007103,0.0892956405878067
+111923,thehoddy another dinner date my calendar is set up to my new phone now so i will know it s the right day,0,negative,0.93290705941423,0.9297161102294922,0.9688562154769896
+112307,ii know but i can t seem to find george hill,1,positive,0.0501185377915117,0.0071948133409023,0.0078007578849792
+112321,http twitpic com tgy i got a little bit of rug burn thanks aaronmontijo hahah,0,negative,0.9167989858964424,0.9465792179107666,0.9868533611297609
+112427,i m such a wow nerd hahahaha,0,negative,0.9504885192219478,0.924101173877716,0.9897712469100952
+112719,had a good relaxing day at the beach goin to my friends to swim tomorrow yayyy if it int cold well goodnight everyone,0,negative,0.9484080125611174,0.9808490872383118,0.9845753908157348
+112814,mickmusing â http blip fm leul,0,negative,0.945932493747596,0.9184558391571044,0.9776071906089784
+113143,i got you anytime man just holla if you need me,0,negative,0.9589035060304764,0.9185267090797424,0.9715908765792848
+113209,kinda sad im missing the last week of junior year hopefully ill be in friday,1,positive,0.012343242897939,0.0224916655570268,0.0198327116668224
+113291,nearly pm still not in the mood to sleep,1,positive,0.0994302463667812,0.0292196460068225,0.0042729363776743
+113683,btw total sitting home on replay all nite i need u wit me babe cant c u leavin me babe cus i dont noe wat other road i wukd go l r,1,positive,0.0336376870360752,0.0995833724737167,0.0957714766263961
+113745,sorry i havent been on for a couple of days but im back and i miss everyone,1,positive,0.0737999865961492,0.0889970511198043,0.0228461977094411
+114249,it s am and i got the sudden urge to watch southpark problem i have to get up for class at six bummer kenny rules,1,positive,0.070214250474944,0.0156946908682584,0.0096150357276201
+114386,skaterdays aww you should have come with us guess you were suffering from internet withdrawal,1,positive,0.0499233996252956,0.0356798879802227,0.0371518284082412
+114702,bad news didn t get the job in victoria good news i apparently got the job at my current school,1,positive,0.0571502361122136,0.0110120698809623,0.0489486195147037
+114714,isaponturo haha yeah right,0,negative,0.913426973345996,0.9281134605407716,0.9262369871139526
+115078,therattlesnake your new pic is cute u look like a puppy haha lt,0,negative,0.9343507505857822,0.9658927917480468,0.9937466382980348
+115153,chuckckcooper just got home from a date with dino â how about you di ka na nagpakita,0,negative,0.9397678994159367,0.911457896232605,0.929312229156494
+115202,i love you will,0,negative,0.9366504793423138,0.9472641944885254,0.9128255248069764
+115409,my computer at home is down so i wont be on youtube or twitter til laterrr sorry dudes,1,positive,0.0473432960082661,0.0169793311506509,0.0211453959345817
+115421,so bored and i threw up too much chipotle and coldstones,1,positive,0.0577512124361794,0.091522179543972,0.0138753093779087
+115435,jonasbrosponed nah just the best things in life are simple or so i ve heard,0,negative,0.9399581466683656,0.9417392015457152,0.9638820886611938
+115564,christinefarmer lol cool i love your blog it s always interesting amp informative i ramble a lot i know what you mean abt photos,0,negative,0.9840085774160328,0.9643211960792542,0.9950946569442748
+116422,karinb_za yep have you heard of the twitter cullens i am following them they re funny,0,negative,0.9426328531532244,0.9722535014152528,0.982355535030365
+116900,sha_ron gettin prepared to go back to work morow i ve been off for the last months so sad back on my grind lol,1,positive,0.0081019078943031,0.0165366977453231,0.022457055747509
+117416,fleurterry follow me i need followers so i can look cool hahaha,0,negative,0.9018984312470056,0.903233528137207,0.9852429628372192
+117568,i ve lost a few followers lately what gives nudefacebook doesn t want to know what i m doing anymore,1,positive,0.0451222421347872,0.0220286231487989,0.0371169112622737
+118361,update woooooo i really am sad,1,positive,0.0425688500991246,0.0208423938602209,0.0039607873186469
+118427,karilyn s phone works but i m online erick s computer is slow,1,positive,0.0687861814586017,0.0627188831567764,0.0577053166925907
+118524,i can not believe it s monday already what happened hoping this is just a bad dream please let me wake up on saturday,1,positive,0.0558241600253805,0.011510563082993,0.0270404703915119
+118550,text me to let me know ur ok sweetheart then i ll sleep fine xxxxx,0,negative,0.946911083448802,0.9299195408821106,0.940133571624756
+118933,z_mealor inoo its too confusing,1,positive,0.0965275471090235,0.0769943296909332,0.0489031821489334
+119420,bluntnate haha awww that sucks,1,positive,0.0344970827786254,0.0559542700648307,0.0074896239675581
+119460,loveandbooze this will be a road trip leaving on the th but my sis wants to be back home by the th but i may need to extend,1,positive,0.0496551739635771,0.0777833685278892,0.0687247589230537
+119462,tonibrain i hate that song by eminem it sucks hairy balls,1,positive,0.0421649464893386,0.0350303761661052,0.0950970575213432
+119768,damn still not ready to sing arashi s quot a day in our life quot tomorrow i have it like memorized i still can t read japanese that fast,1,positive,0.0527467569372831,0.0274889059364795,0.0228680074214935
+120313,chrispirillo lol everyone s an expert now,0,negative,0.953791811213517,0.9885796904563904,0.9912039041519164
+120556,jeannelong haha well i m going back in tonight if you want to join cringes all nighters in the ode again,0,negative,0.9073611656154328,0.9619601368904114,0.9740179777145386
+120694,i m watching hank n jim s replay at http stickam com hankandjim on my own join me,0,negative,0.9353400146597434,0.9226609468460084,0.9848983883857728
+120703,is baby sitting today but can t believe the cheek of her housemate telling william to move out because he points out the cooker broke,1,positive,0.0439169905201976,0.012403255328536,0.0066282395273447
+121048,jwood poland we will miss u bunches u r n our prayers,1,positive,0.0925581686017597,0.0658771023154258,0.0860926806926727
+121104,my lb dog tried to eat a jehovah s witness today bad dog,1,positive,0.0684443710672134,0.0112932799383997,0.0059803300537168
+121351,i just wish my otherside would miss me as well just wishes though i guess,1,positive,0.013568674299445,0.0229028817266225,0.0941766649484634
+121360,rachel_simmo well done yesterday glad moseley won that and the hartpury win are the only two positive for a glaws fan,0,negative,0.9753093983157152,0.9392606019973756,0.9783433079719543
+121420,rachaelphillips we got beaten but less than they were getting beaten without me,1,positive,0.0505236771746013,0.0519299767911434,0.0530588179826736
+121495,blondactress oh man that sucks i just woke up,1,positive,0.0363141252515559,0.0277084037661552,0.0283552054315805
+121564,pammiebegood scary i had to get past that number quickly it wigged me out,1,positive,0.0839481543408865,0.0971288979053497,0.0949291214346885
+121619,ddlovato sonny with a chance is so cool i hope you can reply,0,negative,0.9124384985308304,0.9280530214309692,0.986700475215912
+121745,tsongvilay dont worry it doesn t but at least i m good to look at it,0,negative,0.9054072179383246,0.9611135721206664,0.9895715713500975
+121905,ayamgokil cin i miss you already,1,positive,0.0389932298010715,0.0411391630768775,0.043528139591217
+122210,best situation some one at uq gets swine flu and exams are cancelled,1,positive,0.0841536159414038,0.0888446271419525,0.0505176708102226
+122234,karinalopez thanx,0,negative,0.971465160874667,0.9695866703987122,0.992495894432068
+122468,yassak you hate her i love her presentation got cancelled i got up at and went in to work today for this pitch,1,positive,0.0940864329094961,0.0308511164039373,0.0500048957765102
+122533,good night all zzzzzzz,0,negative,0.97733584180692,0.9737382531166076,0.9951984286308287
+122754,phone s back sweet kind of,0,negative,0.943389599002006,0.9563000798225404,0.9870545864105223
+122809,ohschit omg so glad to hear you re settled and everything i am still excite and i hope you get your luggage back lt ily tty soon,0,negative,0.9603560795084958,0.9036237001419068,0.9752489924430848
+122986,roryna pizza aw no i hope your knee is okay lt,1,positive,0.0963314866465305,0.0522536300122737,0.0538493767380714
+123081,pillowtalktoys aw damnnnnn sorry bout your accident dont forget your back hurts alot and you have mental stress,1,positive,0.0491057559384674,0.0888796001672744,0.021822826936841
+123130,tried cooking a cabbage dinner to add veggies into my diet wasn t as good as it was supposed to be but didn t terribly suck,1,positive,0.0306400076716252,0.0328161641955375,0.0184402093291282
+123378,i miss my soffff amp simooon,1,positive,0.0006983644948199,0.0118577349931001,0.0091256378218531
+123524,just got of the phone with taylorxtrauma i miss her so much,1,positive,0.0801568157734601,0.0512338206171989,0.0322222970426082
+123715,cbcebulski the pg movie i m sure it will be amazing though,0,negative,0.9095734346503092,0.9215555787086488,0.9759923219680786
+123742,mornin everyone just seen bobby off tired late night and just feel so hungry yet sick,1,positive,0.0420076061727127,0.0050800275057554,0.0144756902009248
+124033,ok i am confused dakotafanning is the real dakota but i am lost on thefakekristen is that really kristen so lost right now,1,positive,0.0643619347995905,0.0321204662322998,0.0781484842300415
+124102,why is it so hard to finish your own website,1,positive,0.0742592412743013,0.0292874835431575,0.0143923358991742
+124368,k my tooth feels better ima cancel my appointment just gonna go get the fillings and cancel the tooth pull,1,positive,0.0543526118936674,0.0156570933759212,0.0426423959434032
+124499,erockradio erie pa how exciting back with my parents i m pretty cool,0,negative,0.9628911252638104,0.9725737571716307,0.988863468170166
+124591,tryna work but the dang computer froze qwik break to make lunch,1,positive,0.0495750441437926,0.0552015155553817,0.0216566752642393
+124832,farrier sounds like a blast,0,negative,0.9107419630581652,0.946833074092865,0.9808392524719238
+125347,mikecashcash didn t see you once in the uk shame,1,positive,0.0861126316278309,0.0498398505151271,0.0226724371314048
+125665,chamilton oh no boo hoo i think you ll get over it by having the iphone,1,positive,0.0531264209577834,0.056758239865303,0.0517016388475894
+125988,rubenrosalesjr ah that sucks y not _xoxo,1,positive,0.0388399642833633,0.0890382155776023,0.0523760765790939
+126301,i can t find rock band what the hell am i going to do all summer,1,positive,0.0733824916952215,0.0243727229535579,0.0055873864330351
+126303,all the lockers were open amp amp empty and it was kind of sad i wanted to be there sooo bad especially being around some people heehehe,1,positive,0.0080709040216744,0.020362801849842,0.0577584393322467
+126368,still thinking of parisian guy england sucks for me right now just want to be in france with my friends back to the studiezzzz now,1,positive,0.0548876980485372,0.0198667906224727,0.0470741800963878
+126374,is sad now i m sad that i have to call it a night now and leave the world of twitter well i guess tomorrow is another day,1,positive,0.0249175870655281,0.0131813688203692,0.0303867496550083
+126454,sunnyemlie but this never works,1,positive,0.082532928715296,0.0503952987492084,0.0099556511268019
+126620,is watching death at a funeral,1,positive,0.0581211921037544,0.0372304953634738,0.0233976207673549
+126753,mileyrocksmysox it s so cute,0,negative,0.939565162259562,0.9615389108657836,0.9940890073776244
+126982,scotttt thinks i m obsessed with twitter hahaha,0,negative,0.93143031343877,0.9648275375366212,0.9890342950820924
+127048,already got up it s music time wes montgomery moï ½a flor playing now good morning jazz,0,negative,0.9273498469208256,0.993257999420166,0.9903290271759032
+127391,is studing math tomorrow exam and dentist,1,positive,0.0292067745211958,0.0081294365227222,0.0453948825597763
+127564,new moon new moon new moon http bit ly ovqxi november faster come,0,negative,0.9253988772643952,0.9948829412460328,0.9368072748184204
+127567,seriously sick don t know why bedtime boy came down to visit me,1,positive,0.0798933610396035,0.0606376752257347,0.0420090556144714
+127795,michelleerin looks like i m not going to the gym today either no one to watch ave,1,positive,0.0462833031797757,0.0427884645760059,0.0159369930624961
+128150,buckhollywood first you have awesome shorts second im going since ive been in the quot lounge quot since,0,negative,0.9071034383672272,0.9123427271842957,0.900791883468628
+128213,laurinchen i go off honey its enough see you tomorrow i love you â twitter bffs yayy,0,negative,0.9335272688015376,0.946395456790924,0.953837275505066
+128300,can t sleep talk to me,1,positive,0.0416986468346559,0.0520033054053783,0.0201387424021959
+128330,izzndsophtv i want to experience snow we don t have snow here and it sucks,1,positive,0.0247256480673141,0.0267009362578392,0.0110935671254992
+128432,tommcfly gfalcone tooooooom i luv u and gio s s s please giovanna in brasil in may xx happy poynter sday amp hoppusday,0,negative,0.9520984981061986,0.967752993106842,0.910306453704834
+129056,braces are off gums took a beating,1,positive,0.096471929779504,0.0778802782297134,0.0189054477959871
+129077,brittneyparss i ll show you pictures,0,negative,0.9405714137319972,0.9458950757980348,0.9922893643379213
+129338,will someone talk me cos im bored,1,positive,0.0672903880243749,0.0932998955249786,0.0102882999926805
+129469,kamanu sucks cuz i lost the mood after da kids never like listen now that they sleepin in the room no more beers for me to drink haha,1,positive,0.0566590311117235,0.0334379598498344,0.0298730935901403
+129702,amykate being a geek when i need to label things i use my dymo labelwriter i fall into the catagory of quot sad quot apparently,1,positive,0.0908402878569036,0.072562962770462,0.0402002446353435
+129758,distillingwater perhaps later then,0,negative,0.916238590634006,0.9367968440055848,0.9174507260322572
+129796,my lip is killing me i definitely didn t think it was going to hurt this bad p cleaning and stuff around here,1,positive,0.014147672590317,0.0267295893281698,0.0098980637267231
+129922,nadia_fly awwwwwwwwwwwwww gosh so sad t__t but ur gonna get more an upside,1,positive,0.0486771075475994,0.0798173025250434,0.0279543995857238
+130297,heathx jealous i want chipsticks,1,positive,0.0145620123971112,0.0728249624371528,0.0549545474350452
+130337,omg theres a spider in my room and i dont know what to do now,1,positive,0.0382060484397161,0.0142655232921242,0.0063021220266819
+130361,mlexiehayden omg i wish u were just at the airport with me i just twipic d a pic of u r boo,1,positive,0.0447381354552897,0.0169782415032386,0.0868641659617424
+130713,keyonce im tryna get a job up there but u make it seem miserable,1,positive,0.0937138775327169,0.0517701245844364,0.0725709497928619
+130848,chemix um hello simpsons quote you re usually so good at that,0,negative,0.9872822317777202,0.9958397150039672,0.9878528118133544
+130941,newww glasses no contacts fml,1,positive,0.0115577949385408,0.0656958743929863,0.0065897712484002
+131229,dwighthoward do not get anymore techs,1,positive,0.0554605682642128,0.0893033966422081,0.0838153660297393
+131363,tears are words the heart cant express,1,positive,0.0681864269498958,0.0731612592935562,0.0153063545003533
+131398,i want donut stix they only got them in the hood i swear i hate valley stream im moving back home to south sideeee,1,positive,0.059184376922978,0.082662709057331,0.0277692452073097
+131580,haven t even finished this work assignment and i ve been offered another day hospital job,1,positive,0.0255373685343848,0.0490572303533554,0.0233976207673549
+131605,magnumchaos happy monday huh,0,negative,0.9725697148994924,0.9698447585105896,0.9884026646614076
+131608,preparing to strp wallpaper weekend fun,0,negative,0.9176797057217192,0.9771217703819276,0.97642320394516
+131666,mary_rachel dolemite baby petey wheatstraw the avenging disco godfather may the lord cradle rudy ray moore s beautiful soul,0,negative,0.984331319169082,0.9473395943641664,0.9932550191879272
+131853,sunday again i have to work again want to play something,1,positive,0.0588448246016391,0.0462391190230846,0.0252028219401836
+131940,tired and missing my boy have tan lines though result,1,positive,0.0198610208644461,0.0637341141700744,0.0534033328294754
+132102,trihall the fun part is the tilt a whirl is outside my window wish i could have gone to the parade,1,positive,0.0390327396265209,0.0710771307349205,0.0479135327041149
+132439,xbrielle have a good night and yeah hospital beds are lots of fun,0,negative,0.9107839751726364,0.953014612197876,0.9791356921195984
+132730,a friend of my brother is still wet from the rain because i haven t heard that he ring to my door lol i m so sorry sweetie,1,positive,0.0581629295474729,0.0093415062874555,0.0169799905270338
+132840,playing club penguin right now i really feel like being a kid today after i slept like for hours miss my boo,1,positive,0.0573329337120609,0.0583415925502777,0.0684751719236373
+133125,having fun watching so you think you can dance the seattle audtions are intersting wat up with my home town,0,negative,0.9073524170113246,0.9803778529167176,0.9517288208007812
+133242,gotta love miley yes i m talking about her again her music is so good,0,negative,0.9190092428142432,0.9805172085762024,0.9688562154769896
+133504,am in dire need of some wings have had plenty of red bull but still no lift off it has opposite affect on me keeps me grouned,1,positive,0.0595465904789221,0.036776129156351,0.0163401272147893
+133585,hazeyxskies rent damnit hayley now i wanna watch it but i don t own it,1,positive,0.0740503440749923,0.0442312136292457,0.054550215601921
+134653,remez i m at work again,1,positive,0.0734383224781356,0.052306231111288,0.0253954697400331
+134663,miraclebabe ugh i hate disco lol,1,positive,0.0901184329331906,0.0770468339323997,0.0936779975891113
+135031,i cant for the new transformers to come out,1,positive,0.0766125553146506,0.02171884290874,0.0046909325756132
+135382,totsz srry im not going on my laptop sickko here and tryna read my history book ugh totally ewwith,1,positive,0.0410133442615606,0.0784501805901527,0.0171602293848991
+135653,woke up feeling sick then cable and wifi died again now the fire alarm is going off i guess things can only get better from here,1,positive,0.0155785996595142,0.0171030312776565,0.0159676540642976
+135907,was happy in the haze etc,0,negative,0.9207561334258192,0.9479743838310242,0.9783226251602172
+135926,bullines that s too bad when i go anywhere now i pack everything into a carry on everything is wrinkled but no line ups,1,positive,0.0587867864392253,0.0816834270954132,0.0466814786195755
+136026,am still can t sleep anyone have a brick,1,positive,0.0373851672878355,0.017629899084568,0.0153949195519089
+136139,direzze you need a good ol starbucks lots of caffeine and whip cream or something alcoholic but i ll say starbucks for now,0,negative,0.9235682112922778,0.9351991415023804,0.9090225100517272
+136201,sum in let me know what s up for tonight besides king of diamonds,0,negative,0.9445192792177092,0.9595698714256288,0.9704646468162536
+136383,my class is cancelled,1,positive,0.0255916280952246,0.0042586610652506,0.0107559245079755
+136430,gonna go out i dont no where but there ar people down stairs that can drive and im bored,1,positive,0.0495897192320708,0.0967504680156707,0.0328369550406932
+136514,in a bangkok phone booth waiting out a rain storm good cover but humid,1,positive,0.0940371664313539,0.0221057161688804,0.0542989410459995
+136648,ugh god why did you create school out of the days of the week,1,positive,0.0945750926575062,0.0782442092895507,0.0208842158317565
+136762,just had a bath though now my arm is starting to hurt too nowhere near as bad as the hip leg though,1,positive,0.0716545391108911,0.0303832851350307,0.0468120314180851
+136928,my w i s connector is not working properly now it s getting old i guess,1,positive,0.0107655555525761,0.0420791245996952,0.0132994931191205
+136931,i ll be your teddy bear i ll be your clown listening to down by jj lin very touching its in english everyone check it out,0,negative,0.9469976520874444,0.9111457467079164,0.9874235987663268
+137005,brettmcguire the sad thing is it s true,1,positive,0.0457534897084858,0.0333351269364357,0.0086441775783896
+137065,sezzajay yes mainly well for the most part just felt real for hanz but yeah it was great to cya did you enjoy your self x,0,negative,0.9856979050533088,0.964483082294464,0.9521309733390808
+137178,alexalltimelow i hate you for not coming to perth,1,positive,0.0904142792800593,0.0153191164135932,0.0189054477959871
+137385,made shine i hope all is well,0,negative,0.9395868425789606,0.9283950328826904,0.9774138927459716
+137510,wishin thee dude was here wit me sigh maybe a day apart wont hurt i think hes n a bad mood i havent got a call all day luv u,1,positive,0.0036566202151082,0.0646578297019004,0.0448479056358337
+137834,is lookin ward to a long weekend really dont want to go to work day tho x,1,positive,0.0666040700118914,0.0590449459850788,0.0176275447010993
+138168,icyunvcupcake thanx,0,negative,0.971465160874667,0.9695866703987122,0.9901592135429382
+138198,shaundiviney what if i want more calls but my friends are bastards and wont share their phones,1,positive,0.0642861279612453,0.0341647118330001,0.0336847379803657
+138364,twilson nice i miss my xbox,1,positive,0.01948802311614,0.064844511449337,0.0548025965690612
+138788,saahburrrrrbeeeeah good company helps,0,negative,0.9788579263648436,0.9907357096672058,0.9764904975891112
+138841,thinkin bout yaboyblaze watching chris rock member the gooood ol days watching our stand ups,0,negative,0.9580852693676856,0.951511800289154,0.9594212770462036
+138955,is disappointed but we cannot turn back time today will be a long day jiayou sylvia endure http tweet sg,1,positive,0.0162264229323528,0.0116052962839603,0.0874858498573303
+139131,glorysevenfold poooooooooooo we shall catch up soon enough,0,negative,0.9123968236298337,0.933223843574524,0.9086989760398864
+139529,brydiekennedy selena demi and miley should be in a movie together omg poor heidi,1,positive,0.095805105755841,0.060799166560173,0.0640654265880584
+139584,moncherie glad he is doing better tho and yay for free wifi,0,negative,0.9519715986053662,0.9664070010185242,0.9850716590881348
+139799,i wish i had my tablet pen c,1,positive,0.041144498518341,0.0345026217401027,0.0342293232679367
+139831,halfwelshdragon chorale winner bgt diversity yeah that s good gt guess so hehe,0,negative,0.9658856204788094,0.985453724861145,0.9920157194137572
+139839,passionkisses my bad sorry bleakey,1,positive,0.0825848076088803,0.0281465500593185,0.0142819341272115
+139970,lilyroseallen it happened to me and it bit my tongue soooo painful use a straw,1,positive,0.0443930027753576,0.0544363744556903,0.0153358206152915
+140124,i feel like shit today i hope i m not getting sick i get to see my babby finallly,1,positive,0.0036704188920818,0.0447753146290779,0.0462488047778606
+140706,jessimtv thats so sad well don t feel lonsome just click on your jessimtv replies and you are definitely not,1,positive,0.0598941950974203,0.0118226706981658,0.0318889878690242
+140723,yeahh it looks sick i know they doo,1,positive,0.0579287044356206,0.0684295818209648,0.039231926202774
+140757,oh and no more im bored i cant be there is so much to do if im bored then im doing something wrong like spacing out so shame on me,1,positive,0.0158327119378419,0.0342894233763217,0.0121003855019807
